@@ -1,3 +1,4 @@
+/* eslint-disable */
 import { useEffect, useState } from "react";
 import { createTask, retrieveTaskById, updateTask } from "../service/TaskApiService";
 import { Container, Row, Col, Form, Button, Card } from "react-bootstrap";

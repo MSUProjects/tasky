@@ -30,19 +30,84 @@ The Task Management System follows a client-server architecture, with a backend 
 - Database: Contains the MySQL database schema and scripts for creating and managing the database.
 
 ## Project Setup
-## Backend Setup
-- Clone the repository.
-- Navigate to the backend directory.
-- Configure the MySQL database connection in application.properties.
-- Run the Spring Boot application using your IDE or the command line.
-## Frontend Setup
-- Navigate to the frontend directory.
-- Install dependencies using npm install.
-- Start the React application using npm run dev.
- ## Database Setup
-- Create a MySQL database.
-- Execute the database schema script provided in the database directory to create the necessary tables.
-- Update the database connection details in the backend application properties.
+
+### Prerequisites
+
+- Git
+- JDK 17 or newer (JDK 17 is the project's target version)
+- Node.js 18 or newer and npm
+- A MySQL database. For cloud databases such as Aiven, make sure its firewall allows your IP address.
+
+### 1. Clone the repository
+
+```powershell
+git clone <YOUR_REPOSITORY_URL>
+cd Task-Management-System
+```
+
+### 2. Configure the database
+
+Copy the template and fill in your own database values. The `.env` file is ignored by Git, so credentials are not committed.
+
+```powershell
+Copy-Item example.env .env
+```
+
+For a local MySQL database, use:
+
+```properties
+DB_URL=jdbc:mysql://localhost:3306/task_management_system_db
+DB_USERNAME=root
+DB_PASSWORD=your_password
+```
+
+For Aiven or another SSL-required MySQL provider, use its host, port, database, and credentials. Keep `sslMode=REQUIRED` in the JDBC URL:
+
+```properties
+DB_URL=jdbc:mysql://YOUR_HOST:YOUR_PORT/YOUR_DATABASE?sslMode=REQUIRED
+DB_USERNAME=YOUR_USERNAME
+DB_PASSWORD=YOUR_PASSWORD
+```
+
+The application creates or updates its tables automatically on startup, so no separate schema script is needed.
+
+### 3. Start the backend
+
+Open PowerShell in the repository root and run:
+
+```powershell
+$settings = Get-Content .env | Where-Object { $_ -match '^[A-Z_]+=' }
+foreach ($setting in $settings) {
+    $name, $value = $setting -split '=', 2
+    [Environment]::SetEnvironmentVariable($name, $value, 'Process')
+}
+./mvnw.cmd spring-boot:run
+```
+
+The API starts at `http://localhost:8080`. On the first successful startup it creates two development accounts:
+
+- `admin` / `admin`
+- `user` / `user`
+
+Change or remove these seed accounts before deploying the application.
+
+### 4. Start the frontend
+
+Open a second PowerShell window:
+
+```powershell
+cd frontend/Task-Management-System
+npm ci
+npm run dev
+```
+
+Open `http://localhost:3000` in your browser. The frontend is already configured to call the backend at `http://localhost:8080`.
+
+### Troubleshooting
+
+- **`JAVA_HOME not found`:** install a JDK and set `JAVA_HOME` to its folder (for example, `C:\Program Files\Java\jdk-17`), then open a new terminal.
+- **Database connection refused or timed out:** verify the `.env` host, port, database, username, and password; for cloud databases, also allow your current public IP in the provider's network settings.
+- **Lombok-related compilation errors with newer Java releases:** this repository configures Lombok explicitly for modern JDKs. Run `./mvnw.cmd clean compile` once after pulling dependency changes.
 
 ## API Endpoints Documentation
 

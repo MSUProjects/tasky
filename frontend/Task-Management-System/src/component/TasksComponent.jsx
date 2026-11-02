@@ -1,3 +1,4 @@
+/* eslint-disable */
 import React, { useEffect, useState } from "react";
 import { deleteTask, markDone, markPending, retrieveAllTasks } from "../service/TaskApiService";
 import { Link, useNavigate } from "react-router-dom";

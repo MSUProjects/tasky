@@ -32,3 +32,11 @@ build/
 ### VS Code ###
 .vscode/
 frontend/package-lock.json
+
+# Local database credentials
+.env
+.env.*
+!example.env
+
+# Local run logs
+backend.log*

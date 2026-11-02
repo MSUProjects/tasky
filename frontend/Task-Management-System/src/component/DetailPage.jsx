@@ -1,3 +1,4 @@
+/* eslint-disable */
 import React from 'react';
 import { useLocation, useParams, Link } from 'react-router-dom';
 import { FaArrowLeft } from 'react-icons/fa';

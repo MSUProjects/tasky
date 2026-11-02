@@ -31,4 +31,4 @@ export const logout = () => {
   sessionStorage.clear();
 };
 
-export const isAdminUser = () => sessionStorage.getItem('role') === 'ROLE_ADMIN'; // Strict comparison for role check
+export const isAdminUser = () => sessionStorage.getItem('role') === 'ADMIN';

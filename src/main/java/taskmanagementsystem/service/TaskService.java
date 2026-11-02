@@ -6,17 +6,17 @@ import taskmanagementsystem.model.Task;
 import java.util.List;
 
 public interface TaskService {
-    ApiResponse createTask(Task task, Long userId);
+    ApiResponse createTask(Task task, Long userId, String usernameOrEmail);
 
-    ApiResponse getTaskById(Integer taskId);
+    ApiResponse getTaskById(Integer taskId, String usernameOrEmail);
 
-    List<Task> getAllTasks(Long userId);
+    List<Task> getAllTasks(Long userId, String usernameOrEmail);
 
-    ApiResponse updateTask(Task task, Integer id);
+    ApiResponse updateTask(Task task, Integer id, String usernameOrEmail);
 
-    public void deleteTask(Integer id);
+    void deleteTask(Integer id, String usernameOrEmail);
 
-    ApiResponse doneTask(Integer id);
+    ApiResponse doneTask(Integer id, String usernameOrEmail);
 
-    ApiResponse pendingTask(Integer id);
+    ApiResponse pendingTask(Integer id, String usernameOrEmail);
 }

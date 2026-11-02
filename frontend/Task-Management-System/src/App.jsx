@@ -1,83 +1,58 @@
-import HeaderComponent from "./component/HeaderComponent";
-import { BrowserRouter, Navigate, Route, Routes } from "react-router-dom";
-import CreateAccount from "./component/CreateAccount";
-import LoginComponent from "./component/LoginComponent";
-import { getLoggedInUserId, isUserLoggedIn } from "./service/AuthApiService";
-import TasksComponent from "./component/TasksComponent";
-import AddTaskComponent from "./component/AddTaskComponent";
-import TaskHistory from "./component/TaskHistory";
-import HomePage from "./component/Home";
-import DetailPage from "./component/DetailPage";
+/* eslint-disable react/prop-types */
+import { BrowserRouter, Navigate, Outlet, Route, Routes, useLocation } from "react-router-dom";
+import { ToastContainer } from "react-toastify";
+import "react-toastify/dist/ReactToastify.css";
+import AppHeader from "./component/AppHeader";
+import TaskBoard from "./component/TaskBoard";
+import TaskEditor from "./component/TaskEditor";
+import LandingPage from "./component/LandingPage";
+import TaskDetail from "./component/TaskDetail";
+import AuthPage from "./component/AuthPage";
+import AdminUsers from "./component/AdminUsers";
+import { getLoggedInUserId, isAdminUser, isUserLoggedIn } from "./service/AuthApiService";
+import "./App.css";
 
-import { ToastContainer } from 'react-toastify';
-import 'react-toastify/dist/ReactToastify.css';
+const UserRoute = ({ children }) =>
+  !isUserLoggedIn() ? <Navigate to="/login" replace /> : isAdminUser() ? <Navigate to="/admin/users" replace /> : children;
+
+const AdminRoute = ({ children }) =>
+  !isUserLoggedIn() ? <Navigate to="/login" replace /> : isAdminUser() ? children : <Navigate to="/tasks" replace />;
+
+const AppLayout = () => {
+  const location = useLocation();
+  return <>
+    <AppHeader />
+    <main key={location.pathname} className={isUserLoggedIn() ? "app-content" : "public-content"}>
+      <Outlet />
+    </main>
+  </>;
+};
+
+const UserTaskBoard = ({ completedView = false }) =>
+  <UserRoute><TaskBoard userId={getLoggedInUserId()} completedView={completedView} /></UserRoute>;
+
+const UserTaskEditor = () =>
+  <UserRoute><TaskEditor userId={getLoggedInUserId()} /></UserRoute>;
 
 function App() {
-  const activeUserId = getLoggedInUserId();
-
-  function AuthenticatedRoute({ children }) {
-    const isAuthenticated = isUserLoggedIn();
-
-    if (isAuthenticated) {
-      return children;
-    }
-    return <Navigate to="/" />;
-  }
-
   return (
-    <>
-      <BrowserRouter>
-      <ToastContainer />
-        <HeaderComponent />
-        <Routes>
-          <Route path="/" element={<HomePage />} />
-          <Route
-            path="/tasks"
-            element={
-              <AuthenticatedRoute>
-                <TasksComponent userId={activeUserId} />
-              </AuthenticatedRoute>
-            }
-          />
-          <Route
-            path="/add-task"
-            element={
-              <AuthenticatedRoute>
-                <AddTaskComponent userId={activeUserId} />
-              </AuthenticatedRoute>
-            }
-          />
-
-          <Route
-           path="/task-details/:id" 
-           element={
-              <AuthenticatedRoute>
-              <DetailPage userId={activeUserId}/> 
-                </AuthenticatedRoute>
-           }
-              />
-
-          <Route
-            path="/history"
-            element={
-              <AuthenticatedRoute>
-                <TaskHistory userId={activeUserId} />
-              </AuthenticatedRoute>
-            }
-          />
-          <Route
-            path="/update-task/:id"
-            element={
-              <AuthenticatedRoute>
-                <AddTaskComponent userId={activeUserId} />
-              </AuthenticatedRoute>
-            }
-          />
-          <Route path="/create-account" element={<CreateAccount />} />
-          <Route path="/login" element={<LoginComponent />} />
-        </Routes>
-      </BrowserRouter>
-    </>
+    <BrowserRouter>
+      <ToastContainer position="top-right" autoClose={2800} theme="colored" />
+      <Routes>
+        <Route element={<AppLayout />}>
+          <Route path="/" element={<LandingPage />} />
+          <Route path="/create-account" element={<AuthPage mode="register" />} />
+          <Route path="/login" element={<AuthPage mode="login" />} />
+          <Route path="/tasks" element={<UserTaskBoard />} />
+          <Route path="/history" element={<UserTaskBoard completedView />} />
+          <Route path="/add-task" element={<UserTaskEditor />} />
+          <Route path="/update-task/:id" element={<UserTaskEditor />} />
+          <Route path="/task-details/:id" element={<UserRoute><TaskDetail /></UserRoute>} />
+          <Route path="/admin/users" element={<AdminRoute><AdminUsers /></AdminRoute>} />
+        </Route>
+        <Route path="*" element={<Navigate to="/" replace />} />
+      </Routes>
+    </BrowserRouter>
   );
 }
 

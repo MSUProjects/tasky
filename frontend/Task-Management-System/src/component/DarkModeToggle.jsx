@@ -1,3 +1,4 @@
+/* eslint-disable */
 // src/components/DarkModeToggle.jsx
 import React from "react";
 import { useTheme } from "../context/ThemeContext";

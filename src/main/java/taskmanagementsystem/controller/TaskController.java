@@ -8,6 +8,7 @@ import taskmanagementsystem.service.TaskService;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
+import org.springframework.security.core.Authentication;
 import java.util.List;
 
 @RestController
@@ -21,38 +22,38 @@ public class TaskController {
     }
 
     @PostMapping("/user/{id}")
-    public ResponseEntity<ApiResponse> createTask(@Valid @RequestBody Task task, @PathVariable("id") Long userId) {
-        return new ResponseEntity<>(service.createTask(task, userId), HttpStatus.CREATED);
+    public ResponseEntity<ApiResponse> createTask(@Valid @RequestBody Task task, @PathVariable("id") Long userId, Authentication authentication) {
+        return new ResponseEntity<>(service.createTask(task, userId, authentication.getName()), HttpStatus.CREATED);
     }
 
     @GetMapping("/{taskId}")
-    public ResponseEntity<ApiResponse> getTaskById(@PathVariable Integer taskId) {
-        return new ResponseEntity<>(service.getTaskById(taskId), HttpStatus.OK);
+    public ResponseEntity<ApiResponse> getTaskById(@PathVariable Integer taskId, Authentication authentication) {
+        return new ResponseEntity<>(service.getTaskById(taskId, authentication.getName()), HttpStatus.OK);
     }
 
     @GetMapping("/user/{id}")
-    public ResponseEntity<List<Task>> getAllTasks(@PathVariable("id") Long userId) {
-        return new ResponseEntity<>(service.getAllTasks(userId), HttpStatus.OK);
+    public ResponseEntity<List<Task>> getAllTasks(@PathVariable("id") Long userId, Authentication authentication) {
+        return new ResponseEntity<>(service.getAllTasks(userId, authentication.getName()), HttpStatus.OK);
     }
 
     @PutMapping("/{id}")
-    public ResponseEntity<ApiResponse> updateTask(@PathVariable Integer id, @Valid @RequestBody Task task) {
-        return new ResponseEntity<>(service.updateTask(task, id), HttpStatus.OK);
+    public ResponseEntity<ApiResponse> updateTask(@PathVariable Integer id, @Valid @RequestBody Task task, Authentication authentication) {
+        return new ResponseEntity<>(service.updateTask(task, id, authentication.getName()), HttpStatus.OK);
     }
 
     @DeleteMapping("/{id}")
-    public ResponseEntity<String> deleteTaskById(@PathVariable Integer id) {
-        service.deleteTask(id);
+    public ResponseEntity<String> deleteTaskById(@PathVariable Integer id, Authentication authentication) {
+        service.deleteTask(id, authentication.getName());
         return ResponseEntity.ok("Task deleted successfully");
     }
 
     @PatchMapping("/{id}/task-done")
-    public ResponseEntity<ApiResponse> completedTodo(@PathVariable Integer id) {
-        return  ResponseEntity.ok(service.doneTask(id));
+    public ResponseEntity<ApiResponse> completedTodo(@PathVariable Integer id, Authentication authentication) {
+        return  ResponseEntity.ok(service.doneTask(id, authentication.getName()));
     }
 
     @PatchMapping("/{id}/task-pending")
-    public ResponseEntity<ApiResponse> inCompletedTodo(@PathVariable Integer id){
-        return ResponseEntity.ok(service.pendingTask(id));
+    public ResponseEntity<ApiResponse> inCompletedTodo(@PathVariable Integer id, Authentication authentication){
+        return ResponseEntity.ok(service.pendingTask(id, authentication.getName()));
     }
 }
