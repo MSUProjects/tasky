@@ -1,42 +1,40 @@
-# Task Management Web Application
+# Task Management System
 
-This is a comprehensive task management system that empowers users to efficiently organize their tasks. This full-stack application combines the robustness of Spring Boot on the backend, the responsiveness of React.js on the frontend, and the reliability of MySQL as the database.
+A full-stack task management application with user registration, HTTP Basic authentication, personal task boards, task history, and an administrator user-management view.
 
-## Features 
-### User Authentication 
-Users can register and log in to access the system securely.
-Authentication ensures that only authorized users can perform operations.
+## Tech stack
 
-### Task Operations 
+- **Backend:** Java 17, Spring Boot 3.2, Spring Security, Spring Data JPA
+- **Frontend:** React 18, Vite, React Router, Axios, Bootstrap
+- **Database:** MySQL
 
-- **Add Tasks :** Users can effortlessly add new tasks to the system.
-- **View Tasks  :** A user-friendly interface displays all tasks for quick and easy reference.
-- **Edit Tasks :** Users have the flexibility to modify task details as needed.
-- **Delete Tasks  :** Unwanted tasks can be removed to keep the task list organized.
-- **Mark as Complete :** Users can mark tasks as complete for effective progress tracking.
+## Features
 
+- Create an account and sign in securely
+- Create, view, update, and delete personal tasks
+- Mark tasks as completed or return them to pending
+- Browse completed-task history and individual task details
+- Administrator-only user listing and deletion
+- Light/dark theme support in the client
 
-## Tech Stack 
-**Client:** React, ViteJS, BootStrap
-**Server:** Java, Spring Boot
-**Database:** MySQL
+## Project structure
 
-## Architecture
-The Task Management System follows a client-server architecture, with a backend built using Java and Spring Boot serving as the server-side application. The frontend is developed using React, providing a user-friendly interface for interacting with the system. MySQL is used as the database to store task-related data.
+```text
+.
+├── src/                                # Spring Boot API
+├── frontend/Task-Management-System/    # React + Vite client
+├── example.env                         # Database configuration template
+├── run.ps1                             # Backend startup helper
+└── pom.xml
+```
 
-## Modules
-- Backend: Contains the Java and Spring Boot application responsible for handling business logic and database operations.
-- Frontend: Includes the React application responsible for providing a user interface for interacting with the system.
-- Database: Contains the MySQL database schema and scripts for creating and managing the database.
+## Prerequisites
 
-## Project Setup
+- JDK 17 or later
+- Node.js 18 or later with npm
+- MySQL 8 or a compatible managed MySQL service
 
-### Prerequisites
-
-- Git
-- JDK 17 or newer (JDK 17 is the project's target version)
-- Node.js 18 or newer and npm
-- A MySQL database. For cloud databases such as Aiven, make sure its firewall allows your IP address.
+## Getting started
 
 ### 1. Clone the repository
 
@@ -45,35 +43,41 @@ git clone <YOUR_REPOSITORY_URL>
 cd Task-Management-System
 ```
 
-### 2. Configure the database
+### 2. Configure MySQL
 
-Copy the template and fill in your own database values. The `.env` file is ignored by Git, so credentials are not committed.
+Create a database, then copy the environment template:
 
 ```powershell
 Copy-Item example.env .env
 ```
 
-For a local MySQL database, use:
+Edit `.env` with your connection details. For local MySQL:
 
 ```properties
-DB_URL=jdbc:mysql://localhost:3306/task_management_system_db
+DB_JDBC_URL=jdbc:mysql://localhost:3306/task_management_system_db
 DB_USERNAME=root
 DB_PASSWORD=your_password
 ```
 
-For Aiven or another SSL-required MySQL provider, use its host, port, database, and credentials. Keep `sslMode=REQUIRED` in the JDBC URL:
+For an SSL-required managed database, include the provider host, port, database, and `sslMode=REQUIRED`:
 
 ```properties
-DB_URL=jdbc:mysql://YOUR_HOST:YOUR_PORT/YOUR_DATABASE?sslMode=REQUIRED
+DB_JDBC_URL=jdbc:mysql://YOUR_HOST:YOUR_PORT/YOUR_DATABASE?sslMode=REQUIRED
 DB_USERNAME=YOUR_USERNAME
 DB_PASSWORD=YOUR_PASSWORD
 ```
 
-The application creates or updates its tables automatically on startup, so no separate schema script is needed.
+The application uses `spring.jpa.hibernate.ddl-auto=update`, so tables are created or updated when the backend starts.
 
 ### 3. Start the backend
 
-Open PowerShell in the repository root and run:
+From the repository root, load `.env` into the current PowerShell session and start Spring Boot:
+
+```powershell
+.\run.ps1
+```
+
+Alternatively, run the commands manually:
 
 ```powershell
 $settings = Get-Content .env | Where-Object { $_ -match '^[A-Z_]+=' }
@@ -81,15 +85,19 @@ foreach ($setting in $settings) {
     $name, $value = $setting -split '=', 2
     [Environment]::SetEnvironmentVariable($name, $value, 'Process')
 }
-./mvnw.cmd spring-boot:run
+.\mvnw.cmd spring-boot:run
 ```
 
-The API starts at `http://localhost:8080`. On the first successful startup it creates two development accounts:
+The API listens on `http://localhost:8080`.
 
-- `admin` / `admin`
-- `user` / `user`
+On an empty database, two development accounts are created:
 
-Change or remove these seed accounts before deploying the application.
+| Role | Username | Password |
+| --- | --- | --- |
+| Administrator | `admin` | `admin` |
+| User | `user` | `user` |
+
+Change or remove these accounts before deploying.
 
 ### 4. Start the frontend
 
@@ -101,142 +109,85 @@ npm ci
 npm run dev
 ```
 
-Open `http://localhost:3000` in your browser. The frontend is already configured to call the backend at `http://localhost:8080`.
+Open `http://localhost:3000`. The client is configured to call the backend at `http://localhost:8080`.
 
-### Troubleshooting
+## API overview
 
-- **`JAVA_HOME not found`:** install a JDK and set `JAVA_HOME` to its folder (for example, `C:\Program Files\Java\jdk-17`), then open a new terminal.
-- **Database connection refused or timed out:** verify the `.env` host, port, database, username, and password; for cloud databases, also allow your current public IP in the provider's network settings.
-- **Lombok-related compilation errors with newer Java releases:** this repository configures Lombok explicitly for modern JDKs. Run `./mvnw.cmd clean compile` once after pulling dependency changes.
+Task endpoints require HTTP Basic authentication for a user with the `USER` authority. Admin endpoints require the `ADMIN` authority. Requests use `Authorization: Basic <base64(username:password)>`.
 
-## API Endpoints Documentation
+### Authentication
 
-### 1. Create Task
+| Method | Endpoint | Description |
+| --- | --- | --- |
+| `POST` | `/api/auth/register` | Register a user |
+| `POST` | `/api/auth/login` | Validate credentials and return the user ID, username, and role |
 
-- **Endpoint:** `POST http://localhost:8080/api/v1/tasks/user/1`
-- **Description:** Creates a new task for the specified user.
-- **Request Body:**
-  ```json
-  {
-    "task": "go to swim",
-    "details": "go to swim"
-  }
- - **Response Body:**
-   ```json
-   {
-    "message": "Task Saved",
-   "data": {
-    "id": 1,
-    "task": "go to swim",
-    "details": "go to swim",
-    "completed": false,
-    "taskCreatedAt": "Timestamp",
-    "user": {
-      "userId": 1,
-      "username": "sandesh",
-      "email": "sandesh@gmail.com"
-        }
-      }
-   }
+Register request:
 
-
-### 2. Get Task by ID
-- **Endpoint**: GET- `http://localhost:8080/api/v1/tasks/1`
-- **Description**: Retrieves a task by its ID.
-- Response Body:
 ```json
 {
-  "message": "Found task",
-  "data": {
-    "id": 1,
-    "task": "go to swim",
-    "details": "go to swim",
-    "completed": false,
-    "taskCreatedAt": "Timestamp",
-    "user": {
-      "userId": 1,
-      "username": "sandesh",
-      "email": "sandesh@gmail.com"
-    }
-  }
+  "username": "jane",
+  "email": "jane@example.com",
+  "password": "secure-password"
 }
-
-
 ```
-### 3. Get All Tasks for User
-- **Endpoint**: GET- `http://localhost:8080/api/v1/tasks/user/1`
-- **Description**: Retrieves all tasks for the specified user.
-- Response Body:
+
+Login request:
+
 ```json
-
-[
-  {
-    "id": 1,
-    "task": "go to swim",
-    "details": "go to swim",
-    "completed": false,
-    "taskCreatedAt": "Timestamp",
-    "user": {
-      "userId": 1,
-      "username": "sandesh",
-      "email": "sandesh@gmail.com"
-    }
-  },
-  {
-    "id": 2,
-    "task": "play cricket",
-    "details": "play cricket",
-    "completed": true,
-    "taskCreatedAt": "Timestamp",
-    "user": {
-      "userId": 1,
-      "username": "sandesh",
-      "email": "sandesh@gmail.com"
-    }
-  }
-]
-
-```
-### 4. Update Task
-- **Endpoint**: PUT- `http://localhost:8080/api/v1/tasks/1`
-- **Description**: Updates the details of a task.
-- Request Body:
-```json
-
 {
-  "task": "go to swim in the afternoon",
-  "details": "go to swim in the afternoon"
+  "username": "jane",
+  "password": "secure-password"
 }
 ```
-- Response Body:
+
+### Tasks
+
+| Method | Endpoint | Description |
+| --- | --- | --- |
+| `POST` | `/api/v1/tasks/user/{userId}` | Create a task |
+| `GET` | `/api/v1/tasks/user/{userId}` | List a user's tasks |
+| `GET` | `/api/v1/tasks/{taskId}` | Get one task |
+| `PUT` | `/api/v1/tasks/{taskId}` | Update a task |
+| `DELETE` | `/api/v1/tasks/{taskId}` | Delete a task |
+| `PATCH` | `/api/v1/tasks/{taskId}/task-done` | Mark a task complete |
+| `PATCH` | `/api/v1/tasks/{taskId}/task-pending` | Mark a task pending |
+
+Create or update task body:
+
 ```json
-
 {
-  "message": "Task updated!",
-  "data": {
-    "id": 1,
-    "task": "go to swim in the afternoon",
-    "details": "go to swim in the afternoon",
-    "completed": false,
-    "taskCreatedAt": "Timestamp",
-    "user": {
-      "userId": 1,
-      "username": "sandesh",
-      "email": "sandesh@gmail.com"
-    }
-  }
+  "task": "Prepare project demo",
+  "details": "Complete slides and rehearse"
 }
-
 ```
 
-### 5. Delete Task
-- **Endpoint**: DELETE- `http://localhost:8080/api/v1/tasks/1`
-- **Description**: Deletes a task by its ID.
-- Response Body:
-```json
+### Administration
 
-{
-  "message": "Task deleted successfully"
-}
+| Method | Endpoint | Description |
+| --- | --- | --- |
+| `GET` | `/api/admin/users` | List users |
+| `DELETE` | `/api/admin/users/{userId}` | Delete a user (an administrator cannot delete their own account) |
 
+## Scripts
+
+Backend:
+
+```powershell
+.\mvnw.cmd test
+.\mvnw.cmd clean compile
 ```
+
+Frontend (from `frontend/Task-Management-System`):
+
+```powershell
+npm run lint
+npm run build
+```
+
+## Troubleshooting
+
+- **Database connection fails:** Verify `DB_JDBC_URL`, `DB_USERNAME`, and `DB_PASSWORD`; for managed databases, ensure your IP is allowed by the provider.
+- **`JAVA_HOME` is not found:** Install JDK 17+ and set `JAVA_HOME` to its installation directory, then open a new terminal.
+- **Frontend cannot reach the API:** Ensure the backend is running on port `8080` and the frontend is running on port `3000`.
+- **Lombok compilation errors:** Run `.\mvnw.cmd clean compile` after dependency changes and ensure your IDE has Lombok support enabled.
