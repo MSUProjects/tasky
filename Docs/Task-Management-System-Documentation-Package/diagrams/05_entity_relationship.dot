@@ -1,0 +1,8 @@
+digraph G {
+ graph [rankdir=LR, bgcolor="white", pad="0.25", nodesep="0.9", ranksep="0.8", fontname="DejaVu Sans", label="Figure 4.4  |  Entity Relationship Diagram", labelloc=t, fontsize=20, fontcolor="#17243A"];
+ node [shape=plain, fontname="DejaVu Sans", fontsize=10];
+ edge [fontname="DejaVu Sans", fontsize=10, color="#18A999", penwidth=1.7, dir=none];
+ User [label=< <TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="7" COLOR="#D7DFEA"><TR><TD BGCOLOR="#17243A" COLSPAN="2"><FONT COLOR="white"><B>USER</B></FONT></TD></TR><TR><TD ALIGN="LEFT"><B>PK</B> id</TD><TD ALIGN="LEFT">BIGINT / Long</TD></TR><TR><TD ALIGN="LEFT">username</TD><TD ALIGN="LEFT">VARCHAR, unique, not null</TD></TR><TR><TD ALIGN="LEFT">email</TD><TD ALIGN="LEFT">VARCHAR, unique, not null</TD></TR><TR><TD ALIGN="LEFT">password</TD><TD ALIGN="LEFT">VARCHAR, BCrypt hash</TD></TR><TR><TD ALIGN="LEFT">role</TD><TD ALIGN="LEFT">VARCHAR (USER / ADMIN)</TD></TR></TABLE> >];
+ Task [label=< <TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="7" COLOR="#D7DFEA"><TR><TD BGCOLOR="#7B4DFF" COLSPAN="2"><FONT COLOR="white"><B>TASK</B></FONT></TD></TR><TR><TD ALIGN="LEFT"><B>PK</B> id</TD><TD ALIGN="LEFT">INT / Integer</TD></TR><TR><TD ALIGN="LEFT">task</TD><TD ALIGN="LEFT">VARCHAR, not null, not empty</TD></TR><TR><TD ALIGN="LEFT">details</TD><TD ALIGN="LEFT">VARCHAR / text (nullable)</TD></TR><TR><TD ALIGN="LEFT">completed</TD><TD ALIGN="LEFT">BOOLEAN wrapper (nullable in mapping)</TD></TR><TR><TD ALIGN="LEFT">taskCreatedAt</TD><TD ALIGN="LEFT">VARCHAR / String timestamp</TD></TR><TR><TD ALIGN="LEFT"><B>FK</B> user_id*</TD><TD ALIGN="LEFT">Many-to-one to USER.id</TD></TR></TABLE> >];
+ User -> Task [label="1      owns      0..*", arrowhead=none];
+}

@@ -1,0 +1,48 @@
+digraph G {
+ graph [rankdir=TB, bgcolor="white", pad="0.25", nodesep="0.35", ranksep="0.55", splines=ortho, fontname="DejaVu Sans", label="Figure 3.1  |  Task Management System - logical architecture", labelloc=t, fontsize=20, fontcolor="#17243A"];
+ node [shape=box, style="rounded,filled", color="#D7DFEA", penwidth=1.2, fontname="DejaVu Sans", fontsize=11, fontcolor="#253247", margin="0.16,0.10"];
+ edge [color="#63738A", penwidth=1.35, arrowsize=0.75, fontname="DejaVu Sans", fontsize=9, fontcolor="#63738A"];
+ browser [label="Student / Administrator
+Web browser", fillcolor="#EAF1FB", color="#9DB5D2"];
+ react [label="React 18 + Vite client  |  localhost:3000
+React Router • Axios • Bootstrap / React-Bootstrap
+Pages, task components, route guards, theme context", fillcolor="#F1EDFF", color="#7B4DFF"];
+ apis [label="REST API over HTTP
+JSON requests + responses
+Authorization: Basic ...", fillcolor="#EAF1FB"];
+ security [label="Spring Security filter chain
+HTTP Basic • Stateless sessions
+USER / ADMIN authorities • CORS", fillcolor="#FFF3DD", color="#D6A94B"];
+ subgraph cluster_backend { label="Spring Boot 3.2.5 backend  |  Java 17 source target"; color="#C8D2E0"; style="rounded,dashed"; fontname="DejaVu Sans"; fontsize=12; fontcolor="#17243A";
+ controllers [label="Controllers
+AuthController
+TaskController
+AdminUserController", fillcolor="#E7F7F3", color="#18A999"];
+ services [label="Service layer
+AuthServiceImpl
+TaskServiceImpl
+Ownership checks + business rules", fillcolor="#E7F7F3", color="#18A999"];
+ repos [label="Spring Data JPA repositories
+UserRepository • TaskRepository", fillcolor="#E7F7F3", color="#18A999"];
+ entities [label="JPA entities
+User • Task
+DTOs and exception handling", fillcolor="#EAF1FB"];
+ }
+ mysql [shape=cylinder, label="MySQL database
+users table
+tasks table", fillcolor="#FFF3DD", color="#D6A94B"];
+ bootstrap [label="Startup initializer
+InitDatabase
+Seeds demo user, admin and sample tasks
+when required", fillcolor="#FCE8E8", color="#D68D8D"];
+ browser -> react [label="UI interaction"];
+ react -> apis [label="Axios + Basic header"];
+ apis -> security [label="HTTP"];
+ security -> controllers [label="Authorized request"];
+ controllers -> services [label="method call"];
+ services -> repos [label="repository call"];
+ repos -> entities [label="JPA mapping"];
+ entities -> mysql [label="SQL via Hibernate"];
+ bootstrap -> repos [label="startup seed"];
+ {rank=same; react; apis; security;}
+}

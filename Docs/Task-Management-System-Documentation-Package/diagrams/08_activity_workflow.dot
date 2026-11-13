@@ -1,0 +1,38 @@
+digraph G {
+ graph [rankdir=TB, bgcolor="white", pad="0.25", nodesep="0.25", ranksep="0.3", splines=ortho, fontname="DejaVu Sans", label="Figure 4.7  |  Activity - sign-in and task work", labelloc=t, fontsize=20, fontcolor="#17243A"];
+ node [fontname="DejaVu Sans", fontsize=9.5, color="#D7DFEA", fontcolor="#253247", penwidth=1.2, margin="0.15,0.09"];
+ edge [fontname="DejaVu Sans", fontsize=8.5, color="#63738A", fontcolor="#63738A", penwidth=1.1, arrowsize=0.65];
+ start [shape=circle, label="", width=0.18, height=0.18, style=filled, fillcolor="#17243A", color="#17243A"];
+ landing [shape=box, style="rounded,filled", fillcolor="#EAF1FB", label="Open TaskNest / choose login or registration"];
+ valid [shape=diamond, style=filled, fillcolor="#FFF3DD", label="Credentials
+valid?", width=1.35, height=0.75];
+ retry [shape=box, style="rounded,filled", fillcolor="#FCE8E8", label="Show validation / authentication error"];
+ role [shape=diamond, style=filled, fillcolor="#FFF3DD", label="Role?", width=1.2, height=0.65];
+ admin [shape=box, style="rounded,filled", fillcolor="#FFF3DD", label="Admin users view
+List or remove another user"];
+ board [shape=box, style="rounded,filled", fillcolor="#E7F7F3", label="Student task board
+Fetch tasks and show counts"];
+ action [shape=diamond, style=filled, fillcolor="#F1EDFF", label="User action?", width=1.35, height=0.8];
+ edit [shape=box, style="rounded,filled", fillcolor="#E7F7F3", label="Create / edit / view / delete task"];
+ status [shape=box, style="rounded,filled", fillcolor="#E7F7F3", label="Mark complete or move back to pending"];
+ filter [shape=box, style="rounded,filled", fillcolor="#E7F7F3", label="Search / filter / open completed view"];
+ persist [shape=box, style="rounded,filled", fillcolor="#EAF1FB", label="API validates role + ownership; JPA persists to MySQL"];
+ refresh [shape=box, style="rounded,filled", fillcolor="#EAF1FB", label="Return response; update or reload UI"];
+ logout [shape=box, style="rounded,filled", fillcolor="#EAF1FB", label="Log out (clear local/session storage)"];
+ end [shape=doublecircle, label="", width=0.2, height=0.2, style=filled, fillcolor="#17243A", color="#17243A"];
+ start -> landing -> valid;
+ valid -> retry [label="No"]; retry -> landing;
+ valid -> role [label="Yes"];
+ role -> admin [label="ADMIN"];
+ role -> board [label="USER"];
+ admin -> persist -> refresh -> logout;
+ board -> action;
+ action -> edit [label="Task data"];
+ action -> status [label="Status"];
+ action -> filter [label="Browse"];
+ edit -> persist;
+ status -> persist;
+ filter -> refresh;
+ refresh -> board [label="Continue"];
+ logout -> end;
+}

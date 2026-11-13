@@ -13,8 +13,7 @@ import java.util.Objects;
 @ControllerAdvice
 public class GlobalExceptionHandler {
     @ExceptionHandler(ResourceNotFoundException.class)
-    public ResponseEntity<ErrorDetails> handleResourceNotFoundException(ResourceNotFoundException resourceNotFoundException,
-                                                                        WebRequest request){
+    public ResponseEntity<ErrorDetails> handleResourceNotFoundException(ResourceNotFoundException resourceNotFoundException, WebRequest request){
         var errorDetails = new ErrorDetails(
                 LocalDateTime.now(),
                 resourceNotFoundException.getMessage(),
@@ -24,8 +23,7 @@ public class GlobalExceptionHandler {
     }
 
     @ExceptionHandler(ApiException.class)
-    public ResponseEntity<ErrorDetails> handleTaskApiException(ApiException exception,
-                                                               WebRequest request){
+    public ResponseEntity<ErrorDetails> handleTaskApiException(ApiException exception, WebRequest request){
         var errorDetails = new ErrorDetails(
                 LocalDateTime.now(),
                 exception.getMessage(),
@@ -35,8 +33,7 @@ public class GlobalExceptionHandler {
     }
 
     @ExceptionHandler(MethodArgumentNotValidException.class)
-    public ResponseEntity<ErrorDetails> handleMethodArgumentNotValidException(MethodArgumentNotValidException exception,
-                                                                              WebRequest request){
+    public ResponseEntity<ErrorDetails> handleMethodArgumentNotValidException(MethodArgumentNotValidException exception, WebRequest request){
         ErrorDetails errorDetails = new ErrorDetails(
                 LocalDateTime.now(),
                 Objects.requireNonNull(exception.getFieldError()).getDefaultMessage(),

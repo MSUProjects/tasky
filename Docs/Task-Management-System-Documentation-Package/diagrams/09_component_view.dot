@@ -1,0 +1,40 @@
+digraph G {
+ graph [rankdir=TB, bgcolor="white", pad="0.25", nodesep="0.35", ranksep="0.6", fontname="DejaVu Sans", label="Figure 4.8  |  Component view", labelloc=t, fontsize=20, fontcolor="#17243A"];
+ node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=9.5, color="#D7DFEA", fontcolor="#253247", penwidth=1.2, margin="0.15,0.10"];
+ edge [fontname="DejaVu Sans", fontsize=8.2, color="#63738A", fontcolor="#63738A", penwidth=1.1, arrowsize=0.7];
+ subgraph cluster_front { label="Frontend application"; color="#B8A7F3"; style="rounded"; fontname="DejaVu Sans"; fontsize=12; fontcolor="#17243A";
+ routes [label="App.jsx
+React Router + route guards", fillcolor="#F1EDFF"];
+ screens [label="Active screens
+LandingPage • AuthPage
+TaskBoard • TaskEditor
+TaskDetail • AdminUsers", fillcolor="#EAF1FB"];
+ shared [label="Shared UI
+AppHeader • ThemeButton
+ThemeContext • ToastContainer", fillcolor="#EAF1FB"];
+ services [label="API service modules
+AuthApiService
+TaskApiService
+AdminApiService", fillcolor="#E7F7F3"];
+ }
+ subgraph cluster_back { label="Backend application"; color="#83CABE"; style="rounded"; fontname="DejaVu Sans"; fontsize=12; fontcolor="#17243A";
+ filters [label="Security + CORS
+WebSecurityConfig
+CustomUserDetailsService", fillcolor="#FFF3DD"];
+ controllers [label="REST controllers
+Auth / Task / Admin User", fillcolor="#E7F7F3"];
+ servicesb [label="Business services
+AuthServiceImpl
+TaskServiceImpl", fillcolor="#E7F7F3"];
+ repos [label="Repositories
+UserRepository
+TaskRepository", fillcolor="#EAF1FB"];
+ }
+ db [shape=cylinder, label="MySQL
+users • tasks", fillcolor="#FFF3DD"];
+ routes -> screens [label="route renders"];
+ screens -> shared [label="shared UI"];
+ screens -> services [label="calls"];
+ services -> filters [label="REST + Basic auth"];
+ filters -> controllers -> servicesb -> repos -> db;
+}

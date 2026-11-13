@@ -3,7 +3,7 @@ import { FaArrowRotateRight, FaCircleExclamation, FaTrashCan, FaUserGear, FaUser
 import { toast } from "react-toastify";
 import { deleteUser, retrieveUsers } from "../service/AdminApiService";
 import { getLoggedInUserId } from "../service/AuthApiService";
-import "./AdminUsers.css";
+import "../css/AdminUsers.css";
 
 const AdminUsers = () => {
   const [users, setUsers] = useState([]); const [loading, setLoading] = useState(true); const [error, setError] = useState(""); const [deletingId, setDeletingId] = useState(null); const currentUserId = Number(getLoggedInUserId());

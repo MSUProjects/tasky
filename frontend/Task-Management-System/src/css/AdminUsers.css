@@ -1,0 +1,67 @@
+.admin-page .page-intro {
+  margin-bottom: 24px;
+}
+.user-table-wrap {
+  overflow-x: auto;
+  margin-top: 23px;
+}
+.user-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 14px;
+}
+.user-table th {
+  padding: 0 14px 12px;
+  color: var(--muted);
+  font-size: 11px;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+.user-table td {
+  padding: 14px;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+}
+.user-table td:last-child,
+.user-table th:last-child {
+  text-align: right;
+}
+.user-name {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--text);
+}
+.user-name > span {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--lavender);
+  color: var(--primary);
+  font-size: 13px;
+  font-weight: 700;
+}
+.role-pill {
+  display: inline-flex;
+  border-radius: 999px;
+  padding: 5px 9px;
+  font-size: 10px;
+  font-weight: 700;
+}
+.role-pill.admin {
+  background: var(--lavender);
+  color: var(--primary);
+}
+.role-pill.user {
+  background: var(--green-soft);
+  color: var(--green);
+}
+.delete-user {
+  color: #be4a4a;
+}
+.delete-user:hover {
+  background: #fce7e6;
+}

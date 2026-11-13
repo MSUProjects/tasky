@@ -1,0 +1,20 @@
+digraph G {
+ graph [rankdir=LR, bgcolor="white", pad="0.3", nodesep="0.6", ranksep="0.8", fontname="DejaVu Sans", label="Figure 4.2  |  Data Flow Diagram - Level 0 (context)", labelloc=t, fontsize=20, fontcolor="#17243A"];
+ node [fontname="DejaVu Sans", fontsize=11, fontcolor="#253247", penwidth=1.3, color="#D7DFEA", margin="0.18,0.12"];
+ edge [fontname="DejaVu Sans", fontsize=9, color="#63738A", fontcolor="#63738A", penwidth=1.2, arrowsize=0.75];
+ student [shape=box, style="rounded,filled", fillcolor="#EAF1FB", label="External entity
+Student"];
+ admin [shape=box, style="rounded,filled", fillcolor="#FFF3DD", label="External entity
+Administrator"];
+ system [shape=ellipse, style="filled", fillcolor="#F1EDFF", color="#7B4DFF", label="0
+Task Management System
+(TaskNest)"];
+ db [shape=cylinder, style="filled", fillcolor="#E7F7F3", color="#18A999", label="D1: MySQL
+Users + Tasks"];
+ student -> system [label="credentials, task commands, filters"];
+ system -> student [label="auth result, task list, task details, status"];
+ admin -> system [label="admin credentials, user actions"];
+ system -> admin [label="user summaries, operation result"];
+ system -> db [label="read / insert / update / delete"];
+ db -> system [label="user and task records"];
+}
