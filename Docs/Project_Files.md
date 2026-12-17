@@ -1,6 +1,6 @@
 # Workspace Export
 
-_Generated from `Task-Management-System` on 2026-12-17T13:45:52.177096+00:00._
+_Generated from `Task-Management-System` on 2026-12-17T16:03:40.547948+00:00._
 
 ## AI / Workspace Context
 
@@ -20,28 +20,17 @@ This document is a snapshot of the selected project files. File paths are relati
 - [`frontend/Task-Management-System/src/assets/loginPage.jpg`](#file-frontend-task-management-system-src-assets-loginpage-jpg)
 - [`frontend/Task-Management-System/src/assets/logo.svg`](#file-frontend-task-management-system-src-assets-logo-svg)
 - [`frontend/Task-Management-System/src/assets/react.svg`](#file-frontend-task-management-system-src-assets-react-svg)
-- [`frontend/Task-Management-System/src/component/AddTaskComponent.jsx`](#file-frontend-task-management-system-src-component-addtaskcomponent-jsx)
 - [`frontend/Task-Management-System/src/component/AdminUsers.jsx`](#file-frontend-task-management-system-src-component-adminusers-jsx)
 - [`frontend/Task-Management-System/src/component/AppHeader.jsx`](#file-frontend-task-management-system-src-component-appheader-jsx)
 - [`frontend/Task-Management-System/src/component/AuthPage.jsx`](#file-frontend-task-management-system-src-component-authpage-jsx)
-- [`frontend/Task-Management-System/src/component/CreateAccount.jsx`](#file-frontend-task-management-system-src-component-createaccount-jsx)
-- [`frontend/Task-Management-System/src/component/DarkModeToggle.jsx`](#file-frontend-task-management-system-src-component-darkmodetoggle-jsx)
-- [`frontend/Task-Management-System/src/component/DetailPage.jsx`](#file-frontend-task-management-system-src-component-detailpage-jsx)
-- [`frontend/Task-Management-System/src/component/HeaderComponent.jsx`](#file-frontend-task-management-system-src-component-headercomponent-jsx)
-- [`frontend/Task-Management-System/src/component/Home.jsx`](#file-frontend-task-management-system-src-component-home-jsx)
 - [`frontend/Task-Management-System/src/component/LandingPage.jsx`](#file-frontend-task-management-system-src-component-landingpage-jsx)
-- [`frontend/Task-Management-System/src/component/LoginComponent.jsx`](#file-frontend-task-management-system-src-component-logincomponent-jsx)
 - [`frontend/Task-Management-System/src/component/TaskBoard.jsx`](#file-frontend-task-management-system-src-component-taskboard-jsx)
 - [`frontend/Task-Management-System/src/component/TaskCard.jsx`](#file-frontend-task-management-system-src-component-taskcard-jsx)
 - [`frontend/Task-Management-System/src/component/TaskDetail.jsx`](#file-frontend-task-management-system-src-component-taskdetail-jsx)
 - [`frontend/Task-Management-System/src/component/TaskEditor.jsx`](#file-frontend-task-management-system-src-component-taskeditor-jsx)
-- [`frontend/Task-Management-System/src/component/TaskHistory.jsx`](#file-frontend-task-management-system-src-component-taskhistory-jsx)
-- [`frontend/Task-Management-System/src/component/TasksComponent.jsx`](#file-frontend-task-management-system-src-component-taskscomponent-jsx)
 - [`frontend/Task-Management-System/src/component/ThemeButton.jsx`](#file-frontend-task-management-system-src-component-themebutton-jsx)
 - [`frontend/Task-Management-System/src/context/ThemeContext.jsx`](#file-frontend-task-management-system-src-context-themecontext-jsx)
 - [`frontend/Task-Management-System/src/css/AdminUsers.css`](#file-frontend-task-management-system-src-css-adminusers-css)
-- [`frontend/Task-Management-System/src/css/HomePage.css`](#file-frontend-task-management-system-src-css-homepage-css)
-- [`frontend/Task-Management-System/src/css/tasks.css`](#file-frontend-task-management-system-src-css-tasks-css)
 - [`frontend/Task-Management-System/src/design.css`](#file-frontend-task-management-system-src-design-css)
 - [`frontend/Task-Management-System/src/index.css`](#file-frontend-task-management-system-src-index-css)
 - [`frontend/Task-Management-System/src/main.jsx`](#file-frontend-task-management-system-src-main-jsx)
@@ -67,7 +56,7 @@ This document is a snapshot of the selected project files. File paths are relati
 - [`src/main/java/taskmanagementsystem/exception/ErrorDetails.java`](#file-src-main-java-taskmanagementsystem-exception-errordetails-java)
 - [`src/main/java/taskmanagementsystem/exception/GlobalExceptionHandler.java`](#file-src-main-java-taskmanagementsystem-exception-globalexceptionhandler-java)
 - [`src/main/java/taskmanagementsystem/exception/ResourceNotFoundException.java`](#file-src-main-java-taskmanagementsystem-exception-resourcenotfoundexception-java)
-- [`src/main/java/taskmanagementsystem/initilizer/InitDatabase.java`](#file-src-main-java-taskmanagementsystem-initilizer-initdatabase-java)
+- [`src/main/java/taskmanagementsystem/initializer/InitDatabase.java`](#file-src-main-java-taskmanagementsystem-initializer-initdatabase-java)
 - [`src/main/java/taskmanagementsystem/model/Task.java`](#file-src-main-java-taskmanagementsystem-model-task-java)
 - [`src/main/java/taskmanagementsystem/model/User.java`](#file-src-main-java-taskmanagementsystem-model-user-java)
 - [`src/main/java/taskmanagementsystem/repository/TaskRepository.java`](#file-src-main-java-taskmanagementsystem-repository-taskrepository-java)
@@ -212,10 +201,10 @@ DB_PASSWORD=YOUR_PASSWORD
 ```json
 {
   "path": "frontend/Task-Management-System/package-lock.json",
-  "size_bytes": 173741,
-  "modified_utc": "2026-10-18T17:01:06.648285+00:00",
+  "size_bytes": 166019,
+  "modified_utc": "2026-12-17T15:33:33.612067+00:00",
   "mime_type": "application/json",
-  "sha256": "d0bea98edac2fbcedae03ef8f1d78c9fca1f8024a6a0b1a349600fc0c1715cb4"
+  "sha256": "79d31a5ec28fe4b1f87c15186b931b402340891285fb487606d2a7629ba4fc1e"
 }
 ```
 
@@ -231,10 +220,8 @@ DB_PASSWORD=YOUR_PASSWORD
       "version": "0.0.0",
       "dependencies": {
         "axios": "^1.6.8",
-        "bootstrap": "^5.3.3",
         "fa-icons": "^0.2.0",
         "react": "^18.2.0",
-        "react-bootstrap": "^2.10.2",
         "react-dom": "^18.2.0",
         "react-icons": "^5.2.1",
         "react-notifications": "^1.7.4",
@@ -292,7 +279,6 @@ DB_PASSWORD=YOUR_PASSWORD
       "resolved": "https://registry.npmjs.org/@babel/core/-/core-7.24.5.tgz",
       "integrity": "sha512-tVQRucExLQ02Boi4vdPp49svNGcfL2GhdTCT9aldhXgCJVAI21EtRfBettiuLUwce/7r6bFdgs6JFkcdTiFttA==",
       "dev": true,
-      "peer": true,
       "dependencies": {
         "@ampproject/remapping": "^2.2.0",
         "@babel/code-frame": "^7.24.2",
@@ -1169,75 +1155,12 @@ DB_PASSWORD=YOUR_PASSWORD
         "node": ">= 8"
       }
     },
-    "node_modules/@popperjs/core": {
-      "version": "2.11.8",
-      "resolved": "https://registry.npmjs.org/@popperjs/core/-/core-2.11.8.tgz",
-      "integrity": "sha512-P1st0aksCrn9sGZhp8GMYwBnQsbvAWsZAX44oXNNvLHGqAOcoVxmjZiohstwQ7SqKnbR47akdNi+uleWD8+g6A==",
-      "peer": true,
-      "funding": {
-        "type": "opencollective",
-        "url": "https://opencollective.com/popperjs"
-      }
-    },
-    "node_modules/@react-aria/ssr": {
-      "version": "3.9.3",
-      "resolved": "https://registry.npmjs.org/@react-aria/ssr/-/ssr-3.9.3.tgz",
-      "integrity": "sha512-5bUZ93dmvHFcmfUcEN7qzYe8yQQ8JY+nHN6m9/iSDCQ/QmCiE0kWXYwhurjw5ch6I8WokQzx66xKIMHBAa4NNA==",
-      "dependencies": {
-        "@swc/helpers": "^0.5.0"
-      },
-      "engines": {
-        "node": ">= 12"
-      },
-      "peerDependencies": {
-        "react": "^16.8.0 || ^17.0.0-rc.1 || ^18.0.0"
-      }
-    },
     "node_modules/@remix-run/router": {
       "version": "1.16.0",
       "resolved": "https://registry.npmjs.org/@remix-run/router/-/router-1.16.0.tgz",
       "integrity": "sha512-Quz1KOffeEf/zwkCBM3kBtH4ZoZ+pT3xIXBG4PPW/XFtDP7EGhtTiC2+gpL9GnR7+Qdet5Oa6cYSvwKYg6kN9Q==",
       "engines": {
         "node": ">=14.0.0"
-      }
-    },
-    "node_modules/@restart/hooks": {
-      "version": "0.4.16",
-      "resolved": "https://registry.npmjs.org/@restart/hooks/-/hooks-0.4.16.tgz",
-      "integrity": "sha512-f7aCv7c+nU/3mF7NWLtVVr0Ra80RqsO89hO72r+Y/nvQr5+q0UFGkocElTH6MJApvReVh6JHUFYn2cw1WdHF3w==",
-      "dependencies": {
-        "dequal": "^2.0.3"
-      },
-      "peerDependencies": {
-        "react": ">=16.8.0"
-      }
-    },
-    "node_modules/@restart/ui": {
-      "version": "1.6.9",
-      "resolved": "https://registry.npmjs.org/@restart/ui/-/ui-1.6.9.tgz",
-      "integrity": "sha512-mUbygUsJcRurjZCt1f77gg4DpheD1D+Sc7J3JjAkysUj7t8m4EBJVOqWC9788Qtbc69cJ+HlJc6jBguKwS8Mcw==",
-      "dependencies": {
-        "@babel/runtime": "^7.21.0",
-        "@popperjs/core": "^2.11.6",
-        "@react-aria/ssr": "^3.5.0",
-        "@restart/hooks": "^0.4.9",
-        "@types/warning": "^3.0.0",
-        "dequal": "^2.0.3",
-        "dom-helpers": "^5.2.0",
-        "uncontrollable": "^8.0.1",
-        "warning": "^4.0.3"
-      },
-      "peerDependencies": {
-        "react": ">=16.14.0",
-        "react-dom": ">=16.14.0"
-      }
-    },
-    "node_modules/@restart/ui/node_modules/uncontrollable": {
-      "version": "8.0.4",
-      "resolved": "https://registry.npmjs.org/uncontrollable/-/uncontrollable-8.0.4.tgz",
-      "integrity": "sha512-ulRWYWHvscPFc0QQXvyJjY6LIXU56f0h8pQFvhxiKk5V1fcI8gp9Ht9leVAhrVjzqMw0BgjspBINx9r6oyJUvQ==",
-      "peerDependencies": {
-        "react": ">=16.14.0"
       }
     },
     "node_modules/@rollup/rollup-android-arm-eabi": {
@@ -1448,14 +1371,6 @@ DB_PASSWORD=YOUR_PASSWORD
         "win32"
       ]
     },
-    "node_modules/@swc/helpers": {
-      "version": "0.5.11",
-      "resolved": "https://registry.npmjs.org/@swc/helpers/-/helpers-0.5.11.tgz",
-      "integrity": "sha512-YNlnKRWF2sVojTpIyzwou9XoTNbzbzONwRhOoniEioF1AtaitTvVZblaQRrAzChWQ1bLYyYSWzM18y4WwgzJ+A==",
-      "dependencies": {
-        "tslib": "^2.4.0"
-      }
-    },
     "node_modules/@types/babel__core": {
       "version": "7.20.5",
       "resolved": "https://registry.npmjs.org/@types/babel__core/-/babel__core-7.20.5.tgz",
@@ -1506,12 +1421,14 @@ DB_PASSWORD=YOUR_PASSWORD
     "node_modules/@types/prop-types": {
       "version": "15.7.12",
       "resolved": "https://registry.npmjs.org/@types/prop-types/-/prop-types-15.7.12.tgz",
-      "integrity": "sha512-5zvhXYtRNRluoE/jAp4GVsSduVUzNWKkOZrCDBWYtE7biZywwdC2AcEzg+cSMLFRfVgeAFqpfNabiPjxFddV1Q=="
+      "integrity": "sha512-5zvhXYtRNRluoE/jAp4GVsSduVUzNWKkOZrCDBWYtE7biZywwdC2AcEzg+cSMLFRfVgeAFqpfNabiPjxFddV1Q==",
+      "dev": true
     },
     "node_modules/@types/react": {
       "version": "18.3.1",
       "resolved": "https://registry.npmjs.org/@types/react/-/react-18.3.1.tgz",
       "integrity": "sha512-V0kuGBX3+prX+DQ/7r2qsv1NsdfnCLnTgnRJ1pYnxykBhGMz+qj+box5lq7XsO5mtZsBqpjwwTu/7wszPfMBcw==",
+      "dev": true,
       "dependencies": {
         "@types/prop-types": "*",
         "csstype": "^3.0.2"
@@ -1525,19 +1442,6 @@ DB_PASSWORD=YOUR_PASSWORD
       "dependencies": {
         "@types/react": "*"
       }
-    },
-    "node_modules/@types/react-transition-group": {
-      "version": "4.4.10",
-      "resolved": "https://registry.npmjs.org/@types/react-transition-group/-/react-transition-group-4.4.10.tgz",
-      "integrity": "sha512-hT/+s0VQs2ojCX823m60m5f0sL5idt9SO6Tj6Dg+rdphGPIeJbJ6CxvBYkgkGKrYeDjvIpKTR38UzmtHJOGW3Q==",
-      "dependencies": {
-        "@types/react": "*"
-      }
-    },
-    "node_modules/@types/warning": {
-      "version": "3.0.3",
-      "resolved": "https://registry.npmjs.org/@types/warning/-/warning-3.0.3.tgz",
-      "integrity": "sha512-D1XC7WK8K+zZEveUPY+cf4+kgauk8N4eHr/XIHXGlGYkHLud6hK9lYfZk1ry1TNh798cZUCgb6MqGEG8DkJt6Q=="
     },
     "node_modules/@ungap/structured-clone": {
       "version": "1.2.0",
@@ -1569,7 +1473,6 @@ DB_PASSWORD=YOUR_PASSWORD
       "resolved": "https://registry.npmjs.org/acorn/-/acorn-8.11.3.tgz",
       "integrity": "sha512-Y9rRfJG5jcKOE0CLisYbojUjIrIEE7AGMzA/Sm4BslANhbS+cDMpgBdcPT91oJ7OuJ9hYJBx59RjbhxVnrF8Xg==",
       "dev": true,
-      "peer": true,
       "bin": {
         "acorn": "bin/acorn"
       },
@@ -1804,24 +1707,6 @@ DB_PASSWORD=YOUR_PASSWORD
       "integrity": "sha512-3oSeUO0TMV67hN1AmbXsK4yaqU7tjiHlbxRDZOpH0KW9+CeX4bRAaX0Anxt0tx2MrpRpWwQaPwIlISEJhYU5Pw==",
       "dev": true
     },
-    "node_modules/bootstrap": {
-      "version": "5.3.3",
-      "resolved": "https://registry.npmjs.org/bootstrap/-/bootstrap-5.3.3.tgz",
-      "integrity": "sha512-8HLCdWgyoMguSO9o+aH+iuZ+aht+mzW0u3HIMzVu7Srrpv7EBBxTnrFlSCskwdY1+EOFQSm7uMJhNQHkdPcmjg==",
-      "funding": [
-        {
-          "type": "github",
-          "url": "https://github.com/sponsors/twbs"
-        },
-        {
-          "type": "opencollective",
-          "url": "https://opencollective.com/bootstrap"
-        }
-      ],
-      "peerDependencies": {
-        "@popperjs/core": "^2.11.8"
-      }
-    },
     "node_modules/brace-expansion": {
       "version": "1.1.11",
       "resolved": "https://registry.npmjs.org/brace-expansion/-/brace-expansion-1.1.11.tgz",
@@ -1851,7 +1736,6 @@ DB_PASSWORD=YOUR_PASSWORD
           "url": "https://github.com/sponsors/ai"
         }
       ],
-      "peer": true,
       "dependencies": {
         "caniuse-lite": "^1.0.30001587",
         "electron-to-chromium": "^1.4.668",
@@ -2113,14 +1997,6 @@ DB_PASSWORD=YOUR_PASSWORD
         "node": ">=0.4.0"
       }
     },
-    "node_modules/dequal": {
-      "version": "2.0.3",
-      "resolved": "https://registry.npmjs.org/dequal/-/dequal-2.0.3.tgz",
-      "integrity": "sha512-0je+qPKHEMohvfRTCEo3CrPG6cAzAYgmzKyxRiYSSDkS6eGJdyVJm7WaYA5ECaAD9wLB2T4EEeymA5aFVcYXCA==",
-      "engines": {
-        "node": ">=6"
-      }
-    },
     "node_modules/doctrine": {
       "version": "3.0.0",
       "resolved": "https://registry.npmjs.org/doctrine/-/doctrine-3.0.0.tgz",
@@ -2367,7 +2243,6 @@ DB_PASSWORD=YOUR_PASSWORD
       "resolved": "https://registry.npmjs.org/eslint/-/eslint-8.57.0.tgz",
       "integrity": "sha512-dZ6+mexnaTIbSBZWgou51U6OmzIhYM2VcNdtiTtI7qPNZm35Akpr0f6vtw3w1Kmn5PYo+tZVfh13WrhpS6oLqQ==",
       "dev": true,
-      "peer": true,
       "dependencies": {
         "@eslint-community/eslint-utils": "^4.2.0",
         "@eslint-community/regexpp": "^4.6.1",
@@ -3111,14 +2986,6 @@ DB_PASSWORD=YOUR_PASSWORD
       },
       "engines": {
         "node": ">= 0.4"
-      }
-    },
-    "node_modules/invariant": {
-      "version": "2.2.4",
-      "resolved": "https://registry.npmjs.org/invariant/-/invariant-2.2.4.tgz",
-      "integrity": "sha512-phJfQVBuaJM5raOpJjSfkiD6BpbCE4Ns//LaXl6wGYtUBY83nWS6Rf9tXm2e8VaK60JEjYldbPif/A2B1C2gNA==",
-      "dependencies": {
-        "loose-envify": "^1.0.0"
       }
     },
     "node_modules/is-array-buffer": {
@@ -3973,18 +3840,6 @@ DB_PASSWORD=YOUR_PASSWORD
         "react-is": "^16.13.1"
       }
     },
-    "node_modules/prop-types-extra": {
-      "version": "1.1.1",
-      "resolved": "https://registry.npmjs.org/prop-types-extra/-/prop-types-extra-1.1.1.tgz",
-      "integrity": "sha512-59+AHNnHYCdiC+vMwY52WmvP5dM3QLeoumYuEyceQDi9aEhtwN9zIQ2ZNo25sMyXnbh32h+P1ezDsUpUH3JAew==",
-      "dependencies": {
-        "react-is": "^16.3.2",
-        "warning": "^4.0.0"
-      },
-      "peerDependencies": {
-        "react": ">=0.14.0"
-      }
-    },
     "node_modules/proxy-from-env": {
       "version": "1.1.0",
       "resolved": "https://registry.npmjs.org/proxy-from-env/-/proxy-from-env-1.1.0.tgz",
@@ -4023,7 +3878,6 @@ DB_PASSWORD=YOUR_PASSWORD
       "version": "18.3.1",
       "resolved": "https://registry.npmjs.org/react/-/react-18.3.1.tgz",
       "integrity": "sha512-wS+hAgJShR0KhEvPJArfuPVN1+Hz1t0Y6n5jLrGQbkb4urgPE/0Rve+1kMB1v/oWgHgm4WIcV+i7F2pTVj+2iQ==",
-      "peer": true,
       "dependencies": {
         "loose-envify": "^1.1.0"
       },
@@ -4031,40 +3885,10 @@ DB_PASSWORD=YOUR_PASSWORD
         "node": ">=0.10.0"
       }
     },
-    "node_modules/react-bootstrap": {
-      "version": "2.10.2",
-      "resolved": "https://registry.npmjs.org/react-bootstrap/-/react-bootstrap-2.10.2.tgz",
-      "integrity": "sha512-UvB7mRqQjivdZNxJNEA2yOQRB7L9N43nBnKc33K47+cH90/ujmnMwatTCwQLu83gLhrzAl8fsa6Lqig/KLghaA==",
-      "dependencies": {
-        "@babel/runtime": "^7.22.5",
-        "@restart/hooks": "^0.4.9",
-        "@restart/ui": "^1.6.8",
-        "@types/react-transition-group": "^4.4.6",
-        "classnames": "^2.3.2",
-        "dom-helpers": "^5.2.1",
-        "invariant": "^2.2.4",
-        "prop-types": "^15.8.1",
-        "prop-types-extra": "^1.1.0",
-        "react-transition-group": "^4.4.5",
-        "uncontrollable": "^7.2.1",
-        "warning": "^4.0.3"
-      },
-      "peerDependencies": {
-        "@types/react": ">=16.14.8",
-        "react": ">=16.14.0",
-        "react-dom": ">=16.14.0"
-      },
-      "peerDependenciesMeta": {
-        "@types/react": {
-          "optional": true
-        }
-      }
-    },
     "node_modules/react-dom": {
       "version": "18.3.1",
       "resolved": "https://registry.npmjs.org/react-dom/-/react-dom-18.3.1.tgz",
       "integrity": "sha512-5m4nQKp+rZRb09LNH59GM4BxTh9251/ylbKIbpe7TpGxfJ+9kv6BLkLBXIjjspbgbnIBNqlI23tRnTWT0snUIw==",
-      "peer": true,
       "dependencies": {
         "loose-envify": "^1.1.0",
         "scheduler": "^0.23.2"
@@ -4085,11 +3909,6 @@ DB_PASSWORD=YOUR_PASSWORD
       "version": "16.13.1",
       "resolved": "https://registry.npmjs.org/react-is/-/react-is-16.13.1.tgz",
       "integrity": "sha512-24e6ynE2H+OKt4kqsOvNd8kBpV65zoxbA4BVsEOB3ARVWQki/DHzaUoC5KuON/BiccDaCCTZBuOcfZs70kR8bQ=="
-    },
-    "node_modules/react-lifecycles-compat": {
-      "version": "3.0.4",
-      "resolved": "https://registry.npmjs.org/react-lifecycles-compat/-/react-lifecycles-compat-3.0.4.tgz",
-      "integrity": "sha512-fBASbA6LnOU9dOU2eW7aQ8xmYBSXUIWr+UmF9b1efZBazGNO+rcXT/icdKnYm2pTwcRylVUYwW7H1PHfLekVzA=="
     },
     "node_modules/react-notifications": {
       "version": "1.7.4",
@@ -4602,11 +4421,6 @@ DB_PASSWORD=YOUR_PASSWORD
         "node": ">=4"
       }
     },
-    "node_modules/tslib": {
-      "version": "2.6.2",
-      "resolved": "https://registry.npmjs.org/tslib/-/tslib-2.6.2.tgz",
-      "integrity": "sha512-AEYxH93jGFPn/a2iVAwW87VuUIkR1FVUKB77NwMF7nBTDkDrrT/Hpt/IrCJ0QXhW27jTBDcf5ZY7w6RiqTMw2Q=="
-    },
     "node_modules/type-check": {
       "version": "0.4.0",
       "resolved": "https://registry.npmjs.org/type-check/-/type-check-0.4.0.tgz",
@@ -4719,20 +4533,6 @@ DB_PASSWORD=YOUR_PASSWORD
         "url": "https://github.com/sponsors/ljharb"
       }
     },
-    "node_modules/uncontrollable": {
-      "version": "7.2.1",
-      "resolved": "https://registry.npmjs.org/uncontrollable/-/uncontrollable-7.2.1.tgz",
-      "integrity": "sha512-svtcfoTADIB0nT9nltgjujTi7BzVmwjZClOmskKu/E8FW9BXzg9os8OLr4f8Dlnk0rYWJIWr4wv9eKUXiQvQwQ==",
-      "dependencies": {
-        "@babel/runtime": "^7.6.3",
-        "@types/react": ">=16.9.11",
-        "invariant": "^2.2.4",
-        "react-lifecycles-compat": "^3.0.4"
-      },
-      "peerDependencies": {
-        "react": ">=15.0.0"
-      }
-    },
     "node_modules/update-browserslist-db": {
       "version": "1.0.15",
       "resolved": "https://registry.npmjs.org/update-browserslist-db/-/update-browserslist-db-1.0.15.tgz",
@@ -4777,7 +4577,6 @@ DB_PASSWORD=YOUR_PASSWORD
       "resolved": "https://registry.npmjs.org/vite/-/vite-5.2.11.tgz",
       "integrity": "sha512-HndV31LWW05i1BLPMUCE1B9E9GFbOu1MbenhS58FuK6owSO5qHm7GiCotrNY1YE5rMeQSFBGmT5ZaLEjFizgiQ==",
       "dev": true,
-      "peer": true,
       "dependencies": {
         "esbuild": "^0.20.1",
         "postcss": "^8.4.38",
@@ -4826,14 +4625,6 @@ DB_PASSWORD=YOUR_PASSWORD
         "terser": {
           "optional": true
         }
-      }
-    },
-    "node_modules/warning": {
-      "version": "4.0.3",
-      "resolved": "https://registry.npmjs.org/warning/-/warning-4.0.3.tgz",
-      "integrity": "sha512-rpJyN222KWIvHJ/F53XSZv0Zl/accqHR8et1kpaMTD/fLCRxtV8iX8czMzY7sVZupTI3zcUTg8eycS2kNF9l6w==",
-      "dependencies": {
-        "loose-envify": "^1.0.0"
       }
     },
     "node_modules/which": {
@@ -4973,10 +4764,10 @@ DB_PASSWORD=YOUR_PASSWORD
 ```json
 {
   "path": "frontend/Task-Management-System/package.json",
-  "size_bytes": 945,
-  "modified_utc": "2026-10-18T17:01:06.648285+00:00",
+  "size_bytes": 882,
+  "modified_utc": "2026-12-17T15:33:33.472091+00:00",
   "mime_type": "application/json",
-  "sha256": "b5295dff59ca41c5d6d2ed3cb57de538c394110b0b804f481cc6372ec33ee462"
+  "sha256": "617ef3abd9977ea5007e2ea0ce2e80fc1a6b8288f602f8d070e73697c86dc37f"
 }
 ```
 
@@ -4994,10 +4785,8 @@ DB_PASSWORD=YOUR_PASSWORD
   },
   "dependencies": {
     "axios": "^1.6.8",
-    "bootstrap": "^5.3.3",
     "fa-icons": "^0.2.0",
     "react": "^18.2.0",
-    "react-bootstrap": "^2.10.2",
     "react-dom": "^18.2.0",
     "react-icons": "^5.2.1",
     "react-notifications": "^1.7.4",
@@ -5205,165 +4994,203 @@ _Binary file content omitted._
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true" role="img" class="iconify iconify--logos" width="35.93" height="32" preserveAspectRatio="xMidYMid meet" viewBox="0 0 256 228"><path fill="#00D8FF" d="M210.483 73.824a171.49 171.49 0 0 0-8.24-2.597c.465-1.9.893-3.777 1.273-5.621c6.238-30.281 2.16-54.676-11.769-62.708c-13.355-7.7-35.196.329-57.254 19.526a171.23 171.23 0 0 0-6.375 5.848a155.866 155.866 0 0 0-4.241-3.917C100.759 3.829 77.587-4.822 63.673 3.233C50.33 10.957 46.379 33.89 51.995 62.588a170.974 170.974 0 0 0 1.892 8.48c-3.28.932-6.445 1.924-9.474 2.98C17.309 83.498 0 98.307 0 113.668c0 15.865 18.582 31.778 46.812 41.427a145.52 145.52 0 0 0 6.921 2.165a167.467 167.467 0 0 0-2.01 9.138c-5.354 28.2-1.173 50.591 12.134 58.266c13.744 7.926 36.812-.22 59.273-19.855a145.567 145.567 0 0 0 5.342-4.923a168.064 168.064 0 0 0 6.92 6.314c21.758 18.722 43.246 26.282 56.54 18.586c13.731-7.949 18.194-32.003 12.4-61.268a145.016 145.016 0 0 0-1.535-6.842c1.62-.48 3.21-.974 4.76-1.488c29.348-9.723 48.443-25.443 48.443-41.52c0-15.417-17.868-30.326-45.517-39.844Zm-6.365 70.984c-1.4.463-2.836.91-4.3 1.345c-3.24-10.257-7.612-21.163-12.963-32.432c5.106-11 9.31-21.767 12.459-31.957c2.619.758 5.16 1.557 7.61 2.4c23.69 8.156 38.14 20.213 38.14 29.504c0 9.896-15.606 22.743-40.946 31.14Zm-10.514 20.834c2.562 12.94 2.927 24.64 1.23 33.787c-1.524 8.219-4.59 13.698-8.382 15.893c-8.067 4.67-25.32-1.4-43.927-17.412a156.726 156.726 0 0 1-6.437-5.87c7.214-7.889 14.423-17.06 21.459-27.246c12.376-1.098 24.068-2.894 34.671-5.345a134.17 134.17 0 0 1 1.386 6.193ZM87.276 214.515c-7.882 2.783-14.16 2.863-17.955.675c-8.075-4.657-11.432-22.636-6.853-46.752a156.923 156.923 0 0 1 1.869-8.499c10.486 2.32 22.093 3.988 34.498 4.994c7.084 9.967 14.501 19.128 21.976 27.15a134.668 134.668 0 0 1-4.877 4.492c-9.933 8.682-19.886 14.842-28.658 17.94ZM50.35 144.747c-12.483-4.267-22.792-9.812-29.858-15.863c-6.35-5.437-9.555-10.836-9.555-15.216c0-9.322 13.897-21.212 37.076-29.293c2.813-.98 5.757-1.905 8.812-2.773c3.204 10.42 7.406 21.315 12.477 32.332c-5.137 11.18-9.399 22.249-12.634 32.792a134.718 134.718 0 0 1-6.318-1.979Zm12.378-84.26c-4.811-24.587-1.616-43.134 6.425-47.789c8.564-4.958 27.502 2.111 47.463 19.835a144.318 144.318 0 0 1 3.841 3.545c-7.438 7.987-14.787 17.08-21.808 26.988c-12.04 1.116-23.565 2.908-34.161 5.309a160.342 160.342 0 0 1-1.76-7.887Zm110.427 27.268a347.8 347.8 0 0 0-7.785-12.803c8.168 1.033 15.994 2.404 23.343 4.08c-2.206 7.072-4.956 14.465-8.193 22.045a381.151 381.151 0 0 0-7.365-13.322Zm-45.032-43.861c5.044 5.465 10.096 11.566 15.065 18.186a322.04 322.04 0 0 0-30.257-.006c4.974-6.559 10.069-12.652 15.192-18.18ZM82.802 87.83a323.167 323.167 0 0 0-7.227 13.238c-3.184-7.553-5.909-14.98-8.134-22.152c7.304-1.634 15.093-2.97 23.209-3.984a321.524 321.524 0 0 0-7.848 12.897Zm8.081 65.352c-8.385-.936-16.291-2.203-23.593-3.793c2.26-7.3 5.045-14.885 8.298-22.6a321.187 321.187 0 0 0 7.257 13.246c2.594 4.48 5.28 8.868 8.038 13.147Zm37.542 31.03c-5.184-5.592-10.354-11.779-15.403-18.433c4.902.192 9.899.29 14.978.29c5.218 0 10.376-.117 15.453-.343c-4.985 6.774-10.018 12.97-15.028 18.486Zm52.198-57.817c3.422 7.8 6.306 15.345 8.596 22.52c-7.422 1.694-15.436 3.058-23.88 4.071a382.417 382.417 0 0 0 7.859-13.026a347.403 347.403 0 0 0 7.425-13.565Zm-16.898 8.101a358.557 358.557 0 0 1-12.281 19.815a329.4 329.4 0 0 1-23.444.823c-7.967 0-15.716-.248-23.178-.732a310.202 310.202 0 0 1-12.513-19.846h.001a307.41 307.41 0 0 1-10.923-20.627a310.278 310.278 0 0 1 10.89-20.637l-.001.001a307.318 307.318 0 0 1 12.413-19.761c7.613-.576 15.42-.876 23.31-.876H128c7.926 0 15.743.303 23.354.883a329.357 329.357 0 0 1 12.335 19.695a358.489 358.489 0 0 1 11.036 20.54a329.472 329.472 0 0 1-11 20.722Zm22.56-122.124c8.572 4.944 11.906 24.881 6.52 51.026c-.344 1.668-.73 3.367-1.15 5.09c-10.622-2.452-22.155-4.275-34.23-5.408c-7.034-10.017-14.323-19.124-21.64-27.008a160.789 160.789 0 0 1 5.888-5.4c18.9-16.447 36.564-22.941 44.612-18.3ZM128 90.808c12.625 0 22.86 10.235 22.86 22.86s-10.235 22.86-22.86 22.86s-22.86-10.235-22.86-22.86s10.235-22.86 22.86-22.86Z"></path></svg>
 ```
 
-<a id="file-frontend-task-management-system-src-component-addtaskcomponent-jsx"></a>
-## `frontend/Task-Management-System/src/component/AddTaskComponent.jsx`
-
-```json
-{
-  "path": "frontend/Task-Management-System/src/component/AddTaskComponent.jsx",
-  "size_bytes": 3748,
-  "modified_utc": "2026-10-27T04:23:01.426501+00:00",
-  "mime_type": "text/plain",
-  "sha256": "b82ef0f5692a36da0c4a707204371cb39c601f5ae33c59e2472c6ef9e6777a60"
-}
-```
-
-```jsx
-/* eslint-disable */
-import { useEffect, useState } from "react";
-import { createTask, retrieveTaskById, updateTask } from "../service/TaskApiService";
-import { Container, Row, Col, Form, Button, Card } from "react-bootstrap";
-import { useNavigate, useParams } from "react-router-dom";
-import { FaTasks } from "react-icons/fa";
-
-const AddTaskComponent = ({ userId }) => {
-    const [task, setTask] = useState("");
-    const [completed, setCompleted] = useState(false);
-    const taskCreatedAt = new Date().toISOString(); // Convert to ISO string
-    const { id } = useParams();
-    const navigate = useNavigate();
-    const [errors, setErrors] = useState({ task: "" });
-  
-    useEffect(() => {
-      if (id) {
-        retrieveTaskById(id)
-          .then((response) => {
-            console.log(response.data.object);
-            setTask(response.data.object.task);
-            setCompleted(response.data.object.completed);
-          })
-          .catch((error) => console.log(error));
-      }
-    }, [id]);
-  
-    function saveTask(event) {
-      event.preventDefault();
-      if (validateForm()) {
-        const taskObj = {
-          task,
-          completed,
-          taskCreatedAt,
-          updatedAt: new Date().toISOString(), // Add updatedAt field
-        };
-        if (id) {
-          updateTask(taskObj, id)
-            .then(navigate("/tasks"))
-            .catch((error) => console.error(error));
-        } else {
-          createTask(taskObj, userId)
-            .then(navigate("/tasks"))
-            .catch((error) => console.error(error));
-        }
-      }
-    }
-  
-
-  function validateForm() {
-    let valid = true;
-    const errorsCopy = { ...errors };
-    if (task.trim()) {
-      errorsCopy.task = "";
-    } else {
-      errorsCopy.task = "Task field is required";
-      valid = false;
-    }
-    setErrors(errorsCopy);
-    return valid;
-  }
-
-  function AddUpdateText() {
-    if (id) {
-      return "Update";
-    } else {
-      return "Add";
-    }
-  }
-
-  return (
-    <div className="d-flex justify-content-center align-items-center min-vh-100 bg-light">
-      <Container>
-        <Row className="justify-content-center">
-          <Col md={8} lg={6} xl={5}>
-            <Card className="shadow rounded-lg">
-              <Card.Body>
-                <div className="d-flex align-items-center mb-4">
-                  <FaTasks className="mr-3 text-primary" size={32} />
-                  <h2 className="m-0">{AddUpdateText()} Task</h2>
-                </div>
-                <Form onSubmit={saveTask}>
-                  <Form.Group controlId="formTask">
-                    <Form.Label>Task Description</Form.Label>
-                    <Form.Control
-                      as="textarea"
-                      rows={3}
-                      placeholder="Enter task description"
-                      value={task}
-                      onChange={(event) => setTask(event.target.value)}
-                      isInvalid={!!errors.task}
-                      className="rounded-lg"
-                    />
-                    <Form.Control.Feedback type="invalid" className="d-block">
-                      {errors.task}
-                    </Form.Control.Feedback>
-                  </Form.Group>
-                  <Button
-                    variant="primary"
-                    type="submit"
-                    className="mt-3 w-100 rounded-pill"
-                  >
-                    {AddUpdateText()} Task
-                  </Button>
-                </Form>
-              </Card.Body>
-            </Card>
-          </Col>
-        </Row>
-      </Container>
-    </div>
-  );
-};
-
-export default AddTaskComponent;
-```
-
 <a id="file-frontend-task-management-system-src-component-adminusers-jsx"></a>
 ## `frontend/Task-Management-System/src/component/AdminUsers.jsx`
 
 ```json
 {
   "path": "frontend/Task-Management-System/src/component/AdminUsers.jsx",
-  "size_bytes": 3569,
-  "modified_utc": "2026-12-17T12:56:29.361304+00:00",
+  "size_bytes": 5664,
+  "modified_utc": "2026-12-17T15:35:36.540369+00:00",
   "mime_type": "text/plain",
-  "sha256": "dba40b5ae17b51e50b54527aa66a5bdca0b1cd569f2ee5497ac3812f3c49818f"
+  "sha256": "7b14a4f02a2544261ca80e3807f09d2084705de97cd81145bf5e93ae935c0f7a"
 }
 ```
 
 ```jsx
 import { useEffect, useState } from "react";
-import { FaArrowRotateRight, FaCircleExclamation, FaTrashCan, FaUserGear, FaUsers } from "react-icons/fa6";
+import {
+  FaArrowRotateRight,
+  FaCircleExclamation,
+  FaTrashCan,
+  FaUserGear,
+  FaUsers,
+} from "react-icons/fa6";
 import { toast } from "react-toastify";
 import { deleteUser, retrieveUsers } from "../service/AdminApiService";
 import { getLoggedInUserId } from "../service/AuthApiService";
 import "../css/AdminUsers.css";
 
 const AdminUsers = () => {
-  const [users, setUsers] = useState([]); const [loading, setLoading] = useState(true); const [error, setError] = useState(""); const [deletingId, setDeletingId] = useState(null); const currentUserId = Number(getLoggedInUserId());
-  const loadUsers = async () => { setLoading(true); setError(""); try { const response = await retrieveUsers(); setUsers(response.data); } catch { setError("We could not load the user list. Check that the backend is running and try again."); } finally { setLoading(false); } };
-  useEffect(() => { loadUsers(); }, []);
-  const removeUser = async (user) => { if (!window.confirm(`Remove ${user.username}? Their tasks will also be deleted. This cannot be undone.`)) return; setDeletingId(user.id); try { await deleteUser(user.id); setUsers((current) => current.filter((item) => item.id !== user.id)); toast.success("User removed"); } catch (requestError) { toast.error(requestError.response?.data?.message || "The user could not be removed."); } finally { setDeletingId(null); } };
+  const [users, setUsers] = useState([]);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState("");
+  const [deletingId, setDeletingId] = useState(null);
+  const currentUserId = Number(getLoggedInUserId());
+  const loadUsers = async () => {
+    setLoading(true);
+    setError("");
+    try {
+      const response = await retrieveUsers();
+      setUsers(response.data);
+    } catch {
+      setError(
+        "We could not load the user list. Check that the backend is running and try again.",
+      );
+    } finally {
+      setLoading(false);
+    }
+  };
+  useEffect(() => {
+    loadUsers();
+  }, []);
+  const removeUser = async (user) => {
+    if (
+      !window.confirm(
+        `Remove ${user.username}? Their tasks will also be deleted. This cannot be undone.`,
+      )
+    )
+      return;
+    setDeletingId(user.id);
+    try {
+      await deleteUser(user.id);
+      setUsers((current) => current.filter((item) => item.id !== user.id));
+      toast.success("User removed");
+    } catch (requestError) {
+      toast.error(
+        requestError.response?.data?.message ||
+          "The user could not be removed.",
+      );
+    } finally {
+      setDeletingId(null);
+    }
+  };
   const userCount = users.filter((user) => user.role === "USER").length;
-  return <section className="workspace-page admin-page"><div className="page-intro"><div><p className="eyebrow"><FaUserGear />ADMINISTRATION</p><h1>User management</h1><p>Manage accounts for the Tasky workspace.</p></div></div><div className="stat-grid"><div className="stat-card purple"><span><FaUsers /></span><div><small>All accounts</small><strong>{users.length}</strong></div></div><div className="stat-card green"><span><FaUsers /></span><div><small>Student accounts</small><strong>{userCount}</strong></div></div></div><section className="task-panel"><div className="task-panel-top"><div><h2>Workspace users</h2><p>{users.length} account{users.length === 1 ? "" : "s"} in this workspace</p></div><button className="subtle-button" type="button" onClick={loadUsers} disabled={loading}><FaArrowRotateRight />Refresh</button></div>{loading && <div className="state-message"><span className="spinner" />Loading users...</div>}{!loading && error && <div className="state-message error"><FaCircleExclamation /><div><strong>Couldn’t load users</strong><p>{error}</p></div><button className="subtle-button" type="button" onClick={loadUsers}>Try again</button></div>}{!loading && !error && <div className="user-table-wrap"><table className="user-table"><thead><tr><th>User</th><th>Email</th><th>Role</th><th aria-label="Actions" /></tr></thead><tbody>{users.map((user) => <tr key={user.id}><td><div className="user-name"><span>{user.username.slice(0, 1).toUpperCase()}</span><strong>{user.username}{user.id === currentUserId && " (you)"}</strong></div></td><td>{user.email}</td><td><span className={`role-pill ${user.role.toLowerCase()}`}>{user.role === "ADMIN" ? "Administrator" : "User"}</span></td><td><button className="icon-button delete-user" type="button" onClick={() => removeUser(user)} disabled={user.id === currentUserId || deletingId === user.id} aria-label={`Remove ${user.username}`} title={user.id === currentUserId ? "You cannot remove your own account" : "Remove user"}><FaTrashCan /></button></td></tr>)}</tbody></table></div>}</section></section>;
+  return (
+    <section className="workspace-page admin-page">
+      <div className="page-intro">
+        <div>
+          <p className="eyebrow">
+            <FaUserGear />
+            ADMINISTRATION
+          </p>
+          <h1>User management</h1>
+          <p>Manage accounts for the Tasky workspace.</p>
+        </div>
+      </div>
+      <div className="stat-grid">
+        <div className="stat-card purple">
+          <span>
+            <FaUsers />
+          </span>
+          <div>
+            <small>All accounts</small>
+            <strong>{users.length}</strong>
+          </div>
+        </div>
+        <div className="stat-card green">
+          <span>
+            <FaUsers />
+          </span>
+          <div>
+            <small>Student accounts</small>
+            <strong>{userCount}</strong>
+          </div>
+        </div>
+      </div>
+      <section className="task-panel">
+        <div className="task-panel-top">
+          <div>
+            <h2>Workspace users</h2>
+            <p>
+              {users.length} account{users.length === 1 ? "" : "s"} in this
+              workspace
+            </p>
+          </div>
+          <button
+            className="subtle-button"
+            type="button"
+            onClick={loadUsers}
+            disabled={loading}
+          >
+            <FaArrowRotateRight />
+            Refresh
+          </button>
+        </div>
+        {loading && (
+          <div className="state-message">
+            <span className="spinner" />
+            Loading users...
+          </div>
+        )}
+        {!loading && error && (
+          <div className="state-message error">
+            <FaCircleExclamation />
+            <div>
+              <strong>Couldn’t load users</strong>
+              <p>{error}</p>
+            </div>
+            <button className="subtle-button" type="button" onClick={loadUsers}>
+              Try again
+            </button>
+          </div>
+        )}
+        {!loading && !error && (
+          <div className="user-table-wrap">
+            <table className="user-table">
+              <thead>
+                <tr>
+                  <th>User</th>
+                  <th>Email</th>
+                  <th>Role</th>
+                  <th aria-label="Actions" />
+                </tr>
+              </thead>
+              <tbody>
+                {users.map((user) => (
+                  <tr key={user.id}>
+                    <td>
+                      <div className="user-name">
+                        <span>{user.username.slice(0, 1).toUpperCase()}</span>
+                        <strong>
+                          {user.username}
+                          {user.id === currentUserId && " (you)"}
+                        </strong>
+                      </div>
+                    </td>
+                    <td>{user.email}</td>
+                    <td>
+                      <span className={`role-pill ${user.role.toLowerCase()}`}>
+                        {user.role === "ADMIN" ? "Administrator" : "User"}
+                      </span>
+                    </td>
+                    <td>
+                      <button
+                        className="icon-button delete-user"
+                        type="button"
+                        onClick={() => removeUser(user)}
+                        disabled={
+                          user.id === currentUserId || deletingId === user.id
+                        }
+                        aria-label={`Remove ${user.username}`}
+                        title={
+                          user.id === currentUserId
+                            ? "You cannot remove your own account"
+                            : "Remove user"
+                        }
+                      >
+                        <FaTrashCan />
+                      </button>
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        )}
+      </section>
+    </section>
+  );
 };
 
 export default AdminUsers;
@@ -5375,17 +5202,30 @@ export default AdminUsers;
 ```json
 {
   "path": "frontend/Task-Management-System/src/component/AppHeader.jsx",
-  "size_bytes": 2551,
-  "modified_utc": "2026-12-17T12:56:28.370173+00:00",
+  "size_bytes": 3596,
+  "modified_utc": "2026-12-17T15:35:32.820508+00:00",
   "mime_type": "text/plain",
-  "sha256": "68c6150b51a5dcfbb8a07fb311428dc16d9890b4daa2371be2dc64be02bf5423"
+  "sha256": "4d89e81d902f7f02fb5c7df599540a51c202ea72c8829f61dd8d855de5b1f285"
 }
 ```
 
 ```jsx
-import { FaCircleCheck, FaClipboardList, FaClockRotateLeft, FaHouse, FaPlus, FaRightFromBracket, FaUsers } from "react-icons/fa6";
+import {
+  FaCircleCheck,
+  FaClipboardList,
+  FaClockRotateLeft,
+  FaHouse,
+  FaPlus,
+  FaRightFromBracket,
+  FaUsers,
+} from "react-icons/fa6";
 import { NavLink, useNavigate } from "react-router-dom";
-import { getLoggedInUser, isAdminUser, isUserLoggedIn, logout } from "../service/AuthApiService";
+import {
+  getLoggedInUser,
+  isAdminUser,
+  isUserLoggedIn,
+  logout,
+} from "../service/AuthApiService";
 import ThemeButton from "./ThemeButton";
 
 const AppHeader = () => {
@@ -5393,23 +5233,116 @@ const AppHeader = () => {
   const navigate = useNavigate();
   const username = getLoggedInUser();
   const admin = isAdminUser();
-  const signOut = () => { logout(); navigate("/login"); };
+  const signOut = () => {
+    logout();
+    navigate("/login");
+  };
 
   if (!authenticated) {
-    return <header className="public-nav"><NavLink to="/" className="brand"><span className="brand-mark"><FaCircleCheck /></span>Tasky</NavLink><nav><NavLink to="/login">Log in</NavLink><NavLink className="button button-small" to="/create-account">Create account</NavLink></nav></header>;
+    return (
+      <header className="public-nav">
+        <NavLink to="/" className="brand">
+          <span className="brand-mark">
+            <FaCircleCheck />
+          </span>
+          Tasky
+        </NavLink>
+        <nav>
+          <NavLink to="/login">Log in</NavLink>
+          <NavLink className="button button-small" to="/create-account">
+            Create account
+          </NavLink>
+        </nav>
+      </header>
+    );
   }
 
-  const navItems = admin ? [["/admin/users", "Users", FaUsers]] : [["/tasks", "Dashboard", FaClipboardList], ["/history", "Completed", FaClockRotateLeft], ["/add-task", "Add a task", FaPlus]];
-  return <>
-    <aside className="app-sidebar">
-      <NavLink to={admin ? "/admin/users" : "/tasks"} className="brand"><span className="brand-mark"><FaCircleCheck /></span>Tasky</NavLink>
-      <p className="sidebar-label">{admin ? "ADMINISTRATION" : "YOUR WORKSPACE"}</p>
-      <nav className="sidebar-nav">{navItems.map(([to, label, Icon]) => <NavLink key={to} to={to}><Icon />{label}</NavLink>)}</nav>
-      <div className="sidebar-bottom"><div className="student-chip"><span>{username?.slice(0, 1).toUpperCase()}</span><div><strong>{username}</strong><small>{admin ? "Administrator" : "Student workspace"}</small></div></div><ThemeButton /><button className="sign-out" type="button" onClick={signOut}><FaRightFromBracket />Log out</button></div>
-    </aside>
-    <header className="mobile-bar"><NavLink to={admin ? "/admin/users" : "/tasks"} className="brand"><span className="brand-mark"><FaCircleCheck /></span>Tasky</NavLink><div><ThemeButton /><button className="icon-button" type="button" onClick={signOut} aria-label="Log out"><FaRightFromBracket /></button></div></header>
-    <nav className="mobile-nav">{admin ? <NavLink to="/admin/users" className="mobile-add"><FaUsers /><span>Users</span></NavLink> : <><NavLink to="/tasks"><FaHouse /><span>Home</span></NavLink><NavLink to="/history"><FaClockRotateLeft /><span>Done</span></NavLink><NavLink to="/add-task" className="mobile-add"><FaPlus /><span>Add</span></NavLink></>}</nav>
-  </>;
+  const navItems = admin
+    ? [["/admin/users", "Users", FaUsers]]
+    : [
+        ["/tasks", "Dashboard", FaClipboardList],
+        ["/history", "Completed", FaClockRotateLeft],
+        ["/add-task", "Add a task", FaPlus],
+      ];
+  return (
+    <>
+      <aside className="app-sidebar">
+        <NavLink to={admin ? "/admin/users" : "/tasks"} className="brand">
+          <span className="brand-mark">
+            <FaCircleCheck />
+          </span>
+          Tasky
+        </NavLink>
+        <p className="sidebar-label">
+          {admin ? "ADMINISTRATION" : "YOUR WORKSPACE"}
+        </p>
+        <nav className="sidebar-nav">
+          {navItems.map(([to, label, Icon]) => (
+            <NavLink key={to} to={to}>
+              <Icon />
+              {label}
+            </NavLink>
+          ))}
+        </nav>
+        <div className="sidebar-bottom">
+          <div className="student-chip">
+            <span>{username?.slice(0, 1).toUpperCase()}</span>
+            <div>
+              <strong>{username}</strong>
+              <small>{admin ? "Administrator" : "Student workspace"}</small>
+            </div>
+          </div>
+          <ThemeButton />
+          <button className="sign-out" type="button" onClick={signOut}>
+            <FaRightFromBracket />
+            Log out
+          </button>
+        </div>
+      </aside>
+      <header className="mobile-bar">
+        <NavLink to={admin ? "/admin/users" : "/tasks"} className="brand">
+          <span className="brand-mark">
+            <FaCircleCheck />
+          </span>
+          Tasky
+        </NavLink>
+        <div>
+          <ThemeButton />
+          <button
+            className="icon-button"
+            type="button"
+            onClick={signOut}
+            aria-label="Log out"
+          >
+            <FaRightFromBracket />
+          </button>
+        </div>
+      </header>
+      <nav className="mobile-nav">
+        {admin ? (
+          <NavLink to="/admin/users" className="mobile-add">
+            <FaUsers />
+            <span>Users</span>
+          </NavLink>
+        ) : (
+          <>
+            <NavLink to="/tasks">
+              <FaHouse />
+              <span>Home</span>
+            </NavLink>
+            <NavLink to="/history">
+              <FaClockRotateLeft />
+              <span>Done</span>
+            </NavLink>
+            <NavLink to="/add-task" className="mobile-add">
+              <FaPlus />
+              <span>Add</span>
+            </NavLink>
+          </>
+        )}
+      </nav>
+    </>
+  );
 };
 
 export default AppHeader;
@@ -5421,19 +5354,32 @@ export default AppHeader;
 ```json
 {
   "path": "frontend/Task-Management-System/src/component/AuthPage.jsx",
-  "size_bytes": 4628,
-  "modified_utc": "2026-12-17T12:56:28.678701+00:00",
+  "size_bytes": 6526,
+  "modified_utc": "2026-12-17T15:35:45.146096+00:00",
   "mime_type": "text/plain",
-  "sha256": "2f9e345a53d60dc9ef41aa8e0d45d8abd80279ed7f793d87cdd281b51eb534a8"
+  "sha256": "2ac95e4d93051399dd64c891496c2c969a6bcde111e4c00a1016f1adf2e668ff"
 }
 ```
 
 ```jsx
 /* eslint-disable react/prop-types */
 import { useState } from "react";
-import { FaArrowLeft, FaArrowRight, FaCircleCheck, FaEye, FaEyeSlash, FaLock, FaUser } from "react-icons/fa6";
+import {
+  FaArrowLeft,
+  FaArrowRight,
+  FaCircleCheck,
+  FaEye,
+  FaEyeSlash,
+  FaLock,
+  FaUser,
+} from "react-icons/fa6";
 import { Link, useNavigate } from "react-router-dom";
-import { loginApi, registerApi, saveLoggedUser, storeBasicAuth } from "../service/AuthApiService";
+import {
+  loginApi,
+  registerApi,
+  saveLoggedUser,
+  storeBasicAuth,
+} from "../service/AuthApiService";
 import loginVisual from "../assets/loginPage.jpg";
 
 const AuthPage = ({ mode }) => {
@@ -5444,484 +5390,169 @@ const AuthPage = ({ mode }) => {
   const [submitting, setSubmitting] = useState(false);
   const [serverError, setServerError] = useState("");
   const navigate = useNavigate();
-  const update = (field) => (event) => setForm((current) => ({ ...current, [field]: event.target.value }));
+  const update = (field) => (event) =>
+    setForm((current) => ({ ...current, [field]: event.target.value }));
   const validate = () => {
     const next = {};
     if (!form.username.trim()) next.username = "Please enter your username.";
-    if (registering && !/^\S+@\S+\.\S+$/.test(form.email)) next.email = "Enter a valid email address.";
+    if (registering && !/^\S+@\S+\.\S+$/.test(form.email))
+      next.email = "Enter a valid email address.";
     if (!form.password) next.password = "Please enter your password.";
-    else if (registering && form.password.length < 6) next.password = "Password must have at least 6 characters.";
-    setErrors(next); return Object.keys(next).length === 0;
+    else if (registering && form.password.length < 6)
+      next.password = "Password must have at least 6 characters.";
+    setErrors(next);
+    return Object.keys(next).length === 0;
   };
   const submit = async (event) => {
-    event.preventDefault(); setServerError("");
+    event.preventDefault();
+    setServerError("");
     if (!validate()) return;
     setSubmitting(true);
     try {
-      if (registering) { await registerApi(form); navigate("/login", { state: { registered: true } }); }
-      else { const response = await loginApi(form.username, form.password); storeBasicAuth(`Basic ${btoa(`${form.username}:${form.password}`)}`); saveLoggedUser(response.data.id, response.data.username, response.data.role); navigate(response.data.role === "ADMIN" ? "/admin/users" : "/tasks"); }
-    } catch (error) { setServerError(registering ? "We could not create your account. Try a different username or email." : "That username or password does not look right."); }
-    finally { setSubmitting(false); }
+      if (registering) {
+        await registerApi(form);
+        navigate("/login", { state: { registered: true } });
+      } else {
+        const response = await loginApi(form.username, form.password);
+        storeBasicAuth(`Basic ${btoa(`${form.username}:${form.password}`)}`);
+        saveLoggedUser(
+          response.data.id,
+          response.data.username,
+          response.data.role,
+        );
+        navigate(response.data.role === "ADMIN" ? "/admin/users" : "/tasks");
+      }
+    } catch (error) {
+      setServerError(
+        registering
+          ? "We could not create your account. Try a different username or email."
+          : "That username or password does not look right.",
+      );
+    } finally {
+      setSubmitting(false);
+    }
   };
-  return <div className="auth-page"><section className="auth-art"><Link to="/" className="brand"><span className="brand-mark"><FaCircleCheck /></span>Tasky</Link><div className="auth-art-copy"><p className="eyebrow">STUDENT PRODUCTIVITY</p><h1>A little more calm for every busy week.</h1><p>Plan it, complete it, and make room for the things that matter.</p></div><img src={loginVisual} alt="Student signing in to an app" /></section><section className="auth-form-area"><Link to="/" className="back-link"><FaArrowLeft />Back to home</Link><div className="auth-form-wrap"><p className="eyebrow">{registering ? "START YOUR WORKSPACE" : "WELCOME BACK"}</p><h2>{registering ? "Create your account" : "Log in to Tasky"}</h2><p className="form-intro">{registering ? "A simple place for your next big (or small) task." : "Your tasks are waiting for you."}</p><form onSubmit={submit} noValidate>{serverError && <div className="form-alert">{serverError}</div>}<label>Username<div className="input-wrap"><FaUser /><input value={form.username} onChange={update("username")} autoComplete="username" placeholder="e.g. priya_23" /> </div>{errors.username && <small className="field-error">{errors.username}</small>}</label>{registering && <label>Email address<div className="input-wrap"><span>@</span><input type="email" value={form.email} onChange={update("email")} autoComplete="email" placeholder="you@example.com" /></div>{errors.email && <small className="field-error">{errors.email}</small>}</label>}<label>Password<div className="input-wrap"><FaLock /><input type={showPassword ? "text" : "password"} value={form.password} onChange={update("password")} autoComplete={registering ? "new-password" : "current-password"} placeholder={registering ? "At least 6 characters" : "Enter your password"} /><button type="button" onClick={() => setShowPassword((current) => !current)} aria-label="Show or hide password">{showPassword ? <FaEyeSlash /> : <FaEye />}</button></div>{errors.password && <small className="field-error">{errors.password}</small>}</label><button className="button auth-submit" type="submit" disabled={submitting}>{submitting ? "Please wait..." : registering ? "Create my account" : "Log in"}<FaArrowRight /></button></form><p className="auth-switch">{registering ? "Already have an account?" : "New to Tasky?"} <Link to={registering ? "/login" : "/create-account"}>{registering ? "Log in" : "Create an account"}</Link></p></div></section></div>;
+  return (
+    <div className="auth-page">
+      <section className="auth-art">
+        <Link to="/" className="brand">
+          <span className="brand-mark">
+            <FaCircleCheck />
+          </span>
+          Tasky
+        </Link>
+        <div className="auth-art-copy">
+          <p className="eyebrow">STUDENT PRODUCTIVITY</p>
+          <h1>A little more calm for every busy week.</h1>
+          <p>Plan it, complete it, and make room for the things that matter.</p>
+        </div>
+        <img src={loginVisual} alt="Student signing in to an app" />
+      </section>
+      <section className="auth-form-area">
+        <Link to="/" className="back-link">
+          <FaArrowLeft />
+          Back to home
+        </Link>
+        <div className="auth-form-wrap">
+          <p className="eyebrow">
+            {registering ? "START YOUR WORKSPACE" : "WELCOME BACK"}
+          </p>
+          <h2>{registering ? "Create your account" : "Log in to Tasky"}</h2>
+          <p className="form-intro">
+            {registering
+              ? "A simple place for your next big (or small) task."
+              : "Your tasks are waiting for you."}
+          </p>
+          <form onSubmit={submit} noValidate>
+            {serverError && <div className="form-alert">{serverError}</div>}
+            <label>
+              Username
+              <div className="input-wrap">
+                <FaUser />
+                <input
+                  value={form.username}
+                  onChange={update("username")}
+                  autoComplete="username"
+                  placeholder="e.g. priya_23"
+                />{" "}
+              </div>
+              {errors.username && (
+                <small className="field-error">{errors.username}</small>
+              )}
+            </label>
+            {registering && (
+              <label>
+                Email address
+                <div className="input-wrap">
+                  <span>@</span>
+                  <input
+                    type="email"
+                    value={form.email}
+                    onChange={update("email")}
+                    autoComplete="email"
+                    placeholder="you@example.com"
+                  />
+                </div>
+                {errors.email && (
+                  <small className="field-error">{errors.email}</small>
+                )}
+              </label>
+            )}
+            <label>
+              Password
+              <div className="input-wrap">
+                <FaLock />
+                <input
+                  type={showPassword ? "text" : "password"}
+                  value={form.password}
+                  onChange={update("password")}
+                  autoComplete={
+                    registering ? "new-password" : "current-password"
+                  }
+                  placeholder={
+                    registering
+                      ? "At least 6 characters"
+                      : "Enter your password"
+                  }
+                />
+                <button
+                  type="button"
+                  onClick={() => setShowPassword((current) => !current)}
+                  aria-label="Show or hide password"
+                >
+                  {showPassword ? <FaEyeSlash /> : <FaEye />}
+                </button>
+              </div>
+              {errors.password && (
+                <small className="field-error">{errors.password}</small>
+              )}
+            </label>
+            <button
+              className="button auth-submit"
+              type="submit"
+              disabled={submitting}
+            >
+              {submitting
+                ? "Please wait..."
+                : registering
+                  ? "Create my account"
+                  : "Log in"}
+              <FaArrowRight />
+            </button>
+          </form>
+          <p className="auth-switch">
+            {registering ? "Already have an account?" : "New to Tasky?"}{" "}
+            <Link to={registering ? "/login" : "/create-account"}>
+              {registering ? "Log in" : "Create an account"}
+            </Link>
+          </p>
+        </div>
+      </section>
+    </div>
+  );
 };
 
 export default AuthPage;
-```
-
-<a id="file-frontend-task-management-system-src-component-createaccount-jsx"></a>
-## `frontend/Task-Management-System/src/component/CreateAccount.jsx`
-
-```json
-{
-  "path": "frontend/Task-Management-System/src/component/CreateAccount.jsx",
-  "size_bytes": 4773,
-  "modified_utc": "2026-10-18T17:01:06.651787+00:00",
-  "mime_type": "text/plain",
-  "sha256": "5108c5f2b892d8564c43f88efac694115e1ade95a1527322fb01d0d35b32eb78"
-}
-```
-
-```jsx
-import { useState } from "react";
-import { Container, Row, Col } from "react-bootstrap";
-import { registerApi } from "../service/AuthApiService";
-import { useNavigate } from "react-router-dom";
-import "../css/tasks.css";
-
-
-const CreateAccount = () => {
-  const [username, setUsername] = useState("");
-  const [email, setEmail] = useState("");
-  const [password, setPassword] = useState("");
-  const navigate = useNavigate();
-  const [errors, setErrors] = useState({
-    username: "",
-    email: "",
-    password: "",
-  });
-
-  function handleRegistrationForm(event) {
-    event.preventDefault();
-
-    if (validateForm()) {
-      const register = { username, email, password };
-
-      registerApi(register)
-        .then((response) => {
-          console.log(response.data);
-          navigate("/login");
-        })
-        .catch((error) => console.error(error));
-    }
-  }
-
-  function validateForm() {
-    let valid = true;
-
-    const errorsCopy = { ...errors };
-
-    if (!username.trim()) {
-      errorsCopy.username = "Username required";
-      valid = false;
-    } else {
-      errorsCopy.username = "";
-    }
-
-    if (!email.trim()) {
-      errorsCopy.email = "Email required";
-      valid = false;
-    } else if (!isValidEmail(email)) {
-      errorsCopy.email = "Invalid email address";
-      valid = false;
-    } else {
-      errorsCopy.email = "";
-    }
-
-    if (!password.trim()) {
-      errorsCopy.password = "Password required";
-      valid = false;
-    } else if (!isValidPassword(password)) {
-      errorsCopy.password = "Password must be at least 6 characters long";
-      valid = false;
-    } else {
-      errorsCopy.password = "";
-    }
-
-    setErrors(errorsCopy);
-
-    return valid;
-  }
-
-  function isValidEmail(email) {
-    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-    return emailRegex.test(email);
-  }
-
-  function isValidPassword(password) {
-    return password.length >= 6;
-  }
-
-  return (
-    <div className="signup-page">
-      <Container>
-        <Row className="align-items-center">
-          <Col md={6} className="text-center">
-            <img
-              src="/src/assets/loginPage.jpg"
-              alt="Login Page"
-              className="img-fluid"
-            />
-          </Col>
-          <Col md={6}>
-            <div className="signup-form shadow-lg p-5 rounded-3">
-              <h2 className="mb-4 text-center">Create Account</h2>
-              <form onSubmit={handleRegistrationForm}>
-                <div className="mb-3">
-                  <input
-                    type="text"
-                    name="username"
-                    className={`form-control ${
-                      errors.username ? "is-invalid" : ""
-                    }`}
-                    placeholder="Username"
-                    value={username}
-                    onChange={(event) => setUsername(event.target.value)}
-                  />
-                  {errors.username && (
-                    <div className="invalid-feedback">{errors.username}</div>
-                  )}
-                </div>
-                <div className="mb-3">
-                  <input
-                    type="text"
-                    name="email"
-                    className={`form-control ${
-                      errors.email ? "is-invalid" : ""
-                    }`}
-                    placeholder="Email"
-                    value={email}
-                    onChange={(event) => setEmail(event.target.value)}
-                  />
-                  {errors.email && (
-                    <div className="invalid-feedback">{errors.email}</div>
-                  )}
-                </div>
-                <div className="mb-3">
-                  <input
-                    type="password"
-                    name="password"
-                    className={`form-control ${
-                      errors.password ? "is-invalid" : ""
-                    }`}
-                    placeholder="Password"
-                    value={password}
-                    onChange={(event) => setPassword(event.target.value)}
-                  />
-                  {errors.password && (
-                    <div className="invalid-feedback">{errors.password}</div>
-                  )}
-                </div>
-                <div className="text-center">
-                  <button
-                    type="submit"
-                    className="btn btn-dark btn-block"
-                  >
-                    Create
-                  </button>
-                </div>
-              </form>
-            </div>
-          </Col>
-        </Row>
-      </Container>
-    </div>
-  );
-};
-
-export default CreateAccount;
-```
-
-<a id="file-frontend-task-management-system-src-component-darkmodetoggle-jsx"></a>
-## `frontend/Task-Management-System/src/component/DarkModeToggle.jsx`
-
-```json
-{
-  "path": "frontend/Task-Management-System/src/component/DarkModeToggle.jsx",
-  "size_bytes": 800,
-  "modified_utc": "2026-10-27T04:23:01.426501+00:00",
-  "mime_type": "text/plain",
-  "sha256": "df32c52894f11dae8d12115fc11d6aa7ffecff657e7d6f333133df289b627842"
-}
-```
-
-```jsx
-/* eslint-disable */
-// src/components/DarkModeToggle.jsx
-import React from "react";
-import { useTheme } from "../context/ThemeContext";
-
-const DarkModeToggle = () => {
-  const { theme, toggleTheme } = useTheme();
-
-  return (
-    <button
-      onClick={toggleTheme}
-      aria-label="Toggle dark mode"
-      title={theme === "dark" ? "Switch to light mode" : "Switch to dark mode"}
-      style={{
-        display: "inline-flex",
-        alignItems: "center",
-        gap: 8,
-        padding: "6px 10px",
-        borderRadius: 8,
-        border: "none",
-        background: "transparent",
-        color: "var(--text)",
-        cursor: "pointer"
-      }}
-    >
-      {theme === "dark" ? "🌙 Dark" : "☀️ Light"}
-    </button>
-  );
-};
-
-export default DarkModeToggle;
-```
-
-<a id="file-frontend-task-management-system-src-component-detailpage-jsx"></a>
-## `frontend/Task-Management-System/src/component/DetailPage.jsx`
-
-```json
-{
-  "path": "frontend/Task-Management-System/src/component/DetailPage.jsx",
-  "size_bytes": 2206,
-  "modified_utc": "2026-10-27T04:23:01.427499+00:00",
-  "mime_type": "text/plain",
-  "sha256": "c8e8c7338c36f5e83d1fc8ba589deb8118bf5f5ae9272c2ab8d7a6e886911a58"
-}
-```
-
-```jsx
-/* eslint-disable */
-import React from 'react';
-import { useLocation, useParams, Link } from 'react-router-dom';
-import { FaArrowLeft } from 'react-icons/fa';
-import '../css/tasks.css';
-
-const DetailPage = () => {
-    const { state } = useLocation();
-    const { id } = useParams();
-    const task = state || { id };
-
-    return (
-        <div className="container py-5">
-            <div className="row justify-content-center">
-                <div className="col-lg-8">
-                    <div className="card shadow-lg">
-                        <div className="card-body detail-card">
-                            <div className="row mb-4">
-                                <div className="col-auto">
-                                    <Link to="/tasks" className="btn btn-outline-secondary btn-sm">
-                                        <FaArrowLeft className="me-2" />
-                                        Back to Tasks
-                                    </Link>
-                                </div>
-                            </div>
-                            <div className="text-center mb-4">
-                                <h3>Task Details</h3>
-                            </div>
-                            <div className="mb-3">
-                                <h5 className="m-0">Task:</h5>
-                                <p className="m-0">{task.task}</p>
-                            </div>
-                            <div className="mb-3">
-                                <h5 className="m-0">Status:</h5>
-                                <p className={`m-0 ${task.completed ? 'text-success' : 'text-warning'}`}>
-                                    {task.completed ? 'Completed' : 'Pending'}
-                                </p>
-                            </div>
-                            <div>
-                                <h5 className="m-0">Created At:</h5>
-                                <p className="m-0">{task.taskCreatedAt}</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    );
-}
-
-export default DetailPage;
-```
-
-<a id="file-frontend-task-management-system-src-component-headercomponent-jsx"></a>
-## `frontend/Task-Management-System/src/component/HeaderComponent.jsx`
-
-```json
-{
-  "path": "frontend/Task-Management-System/src/component/HeaderComponent.jsx",
-  "size_bytes": 4274,
-  "modified_utc": "2026-10-27T04:23:01.427499+00:00",
-  "mime_type": "text/plain",
-  "sha256": "bef3d3646787fc7a09a07cf1b26f5206a84b2b7dbd46cc463695a9b05b1616cd"
-}
-```
-
-```jsx
-/* eslint-disable */
-import React, { useEffect, useState } from 'react';
-import logo from '../assets/logo.svg';
-import { NavLink, useNavigate } from "react-router-dom";
-import { isUserLoggedIn, logout } from '../service/AuthApiService';
-
-const HeaderComponent = () => {
-    const isAuth = isUserLoggedIn();
-    const navigate = useNavigate();
-
-    // 🌙 Dark Mode State
-    const [darkMode, setDarkMode] = useState(() => {
-        return localStorage.getItem('theme') === 'dark';
-    });
-
-    useEffect(() => {
-        if (darkMode) {
-            document.body.classList.add('dark-mode');
-            localStorage.setItem('theme', 'dark');
-        } else {
-            document.body.classList.remove('dark-mode');
-            localStorage.setItem('theme', 'light');
-        }
-    }, [darkMode]);
-
-    function toggleDarkMode() {
-        setDarkMode(!darkMode);
-    }
-
-    function handleLogout() {
-        logout();
-        navigate('/login');
-    }
-
-    function isUrlHistory() {
-        let url = window.location.href;
-        return url.endsWith("history");
-    }
-
-    return (
-        <div>
-            <nav className="fixed-top navbar navbar-expand-lg navbar-light">
-                <div className="container">
-                    <NavLink className="navbar-brand" to="/">
-                        <img src={logo} alt="logo" width={30} height={30} />
-                    </NavLink>
-                    <button
-                        className="navbar-toggler"
-                        type="button"
-                        data-bs-toggle="collapse"
-                        data-bs-target="#navbarSupportedContent"
-                        aria-controls="navbarSupportedContent"
-                        aria-expanded="false"
-                        aria-label="Toggle navigation"
-                    >
-                        <span className="navbar-toggler-icon"></span>
-                    </button>
-
-                    <ul className="navbar-nav gap-4 ms-auto">
-                        {isAuth && (
-                            <li className="nav-item">
-                                {isUrlHistory() ? (
-                                    <NavLink className="nav-link" to="/Tasks">Tasks</NavLink>
-                                ) : (
-                                    <NavLink className="nav-link" to="/history">Task History</NavLink>
-                                )}
-                            </li>
-                        )}
-
-                        {!isAuth && (
-                            <li className="nav-item">
-                                <NavLink className="nav-link" to="/create-account">Create account</NavLink>
-                            </li>
-                        )}
-
-                        {!isAuth && (
-                            <li className="nav-item">
-                                <NavLink className="nav-link" to="/login">Login</NavLink>
-                            </li>
-                        )}
-
-                        {isAuth && (
-                            <li className="nav-item">
-                                <NavLink className="nav-link" to="/login" onClick={handleLogout}>Logout</NavLink>
-                            </li>
-                        )}
-
-                        {/* 🌙 Dark Mode Toggle — only after login */}
-                        {isAuth && (
-                            <li className="nav-item">
-                                <button
-                                    onClick={toggleDarkMode}
-                                    className="btn btn-outline-secondary"
-                                    style={{
-                                        borderRadius: '20px',
-                                        padding: '5px 12px',
-                                        fontSize: '14px'
-                                    }}
-                                >
-                                    {darkMode ? '🌙 Dark' : '☀️ Light'}
-                                </button>
-                            </li>
-                        )}
-                    </ul>
-                </div>
-            </nav>
-        </div>
-    );
-};
-
-export default HeaderComponent;
-```
-
-<a id="file-frontend-task-management-system-src-component-home-jsx"></a>
-## `frontend/Task-Management-System/src/component/Home.jsx`
-
-```json
-{
-  "path": "frontend/Task-Management-System/src/component/Home.jsx",
-  "size_bytes": 846,
-  "modified_utc": "2026-10-27T04:23:01.428497+00:00",
-  "mime_type": "text/plain",
-  "sha256": "da86b1503a2d97e4078da40575b6220d82cb48a6ec9dbbf9f1a0831ab6e21aa6"
-}
-```
-
-```jsx
-/* eslint-disable */
-import React from 'react';
-import { Container, Row, Col } from 'react-bootstrap';
-import 'bootstrap/dist/css/bootstrap.min.css';
-import '../css/HomePage.css';
-
-const HomePage = () => {
-    return (
-      <div className="center-in-page">
-      
-        <Container>
-          <Row className="justify-content-center align-items-center text-center">
-            <Col lg={8}>
-              <h1 className="display-4">Welcome to <span className="text-primary">Task Management Web Application</span></h1>
-              <p className="lead mb-4">
-                Experience a smarter way to manage tasks. Boost productivity, collaborate seamlessly, and accomplish more in less time.
-              </p>
-            </Col>
-          </Row>
-        </Container>
-      </div>
-    );
-  };
-
-export default HomePage;
 ```
 
 <a id="file-frontend-task-management-system-src-component-landingpage-jsx"></a>
@@ -5930,153 +5561,123 @@ export default HomePage;
 ```json
 {
   "path": "frontend/Task-Management-System/src/component/LandingPage.jsx",
-  "size_bytes": 2134,
-  "modified_utc": "2026-12-17T12:56:28.992688+00:00",
+  "size_bytes": 3097,
+  "modified_utc": "2026-12-17T15:35:52.195709+00:00",
   "mime_type": "text/plain",
-  "sha256": "d77bc9ea27847109dd223a6def6f302bcc35a51c07f85ea9b69776f91d58c223"
+  "sha256": "8681e33e705a96e32607ddc4a6fe2e3506223c037d3040bd869f4016460726e8"
 }
 ```
 
 ```jsx
-import { FaArrowRight, FaCheck, FaClock, FaLayerGroup, FaWandMagicSparkles } from "react-icons/fa6";
+import {
+  FaArrowRight,
+  FaCheck,
+  FaClock,
+  FaLayerGroup,
+  FaWandMagicSparkles,
+} from "react-icons/fa6";
 import { Link } from "react-router-dom";
 
-const LandingPage = () => <div className="landing-page">
-  <section className="hero-section"><div className="hero-copy"><p className="eyebrow"><FaWandMagicSparkles /> YOUR STUDY SIDEKICK</p><h1>Make your <em>next step</em> feel easy.</h1><p className="hero-text">Tasky is a simple, cheerful space for college students to turn busy days into clear, manageable tasks.</p><div className="hero-actions"><Link className="button" to="/create-account">Get started free <FaArrowRight /></Link><Link className="text-link" to="/login">I already have an account</Link></div><div className="mini-proof"><span><FaCheck /></span><p><strong>Small wins count.</strong><br />One clear task at a time.</p></div></div>
-    <div className="hero-visual"><div className="sun-shape" /><div className="hero-note note-one">Assignment<br /><strong>Done ✓</strong></div><div className="hero-note note-two">Read chapter 4</div><div className="visual-card"><div className="visual-card-top"><span>Today’s focus</span><i /></div><h3>Finish project notes</h3><p>Break it down. Start small.</p><div className="progress-track"><span /></div><small>One step closer</small></div><div className="check-orbit"><FaCheck /></div></div>
-  </section>
-  <section className="feature-section"><div><p className="eyebrow">MADE FOR REAL STUDENT DAYS</p><h2>Simple enough to use every day.</h2></div><div className="feature-grid"><article><span className="feature-icon purple"><FaLayerGroup /></span><h3>One calm workspace</h3><p>Keep class work, personal goals, and reminders together without the clutter.</p></article><article><span className="feature-icon orange"><FaClock /></span><h3>Focus on now</h3><p>See what is still in progress, then move it to done when you are ready.</p></article><article><span className="feature-icon green"><FaCheck /></span><h3>Celebrate progress</h3><p>Every checked task becomes a visible reminder that you are getting things done.</p></article></div></section>
-</div>;
+const LandingPage = () => (
+  <div className="landing-page">
+    <section className="hero-section">
+      <div className="hero-copy">
+        <p className="eyebrow">
+          <FaWandMagicSparkles /> YOUR STUDY SIDEKICK
+        </p>
+        <h1>
+          Make your <em>next step</em> feel easy.
+        </h1>
+        <p className="hero-text">
+          Tasky is a simple, cheerful space for college students to turn busy
+          days into clear, manageable tasks.
+        </p>
+        <div className="hero-actions">
+          <Link className="button" to="/create-account">
+            Get started free <FaArrowRight />
+          </Link>
+          <Link className="text-link" to="/login">
+            I already have an account
+          </Link>
+        </div>
+        <div className="mini-proof">
+          <span>
+            <FaCheck />
+          </span>
+          <p>
+            <strong>Small wins count.</strong>
+            <br />
+            One clear task at a time.
+          </p>
+        </div>
+      </div>
+      <div className="hero-visual">
+        <div className="sun-shape" />
+        <div className="hero-note note-one">
+          Assignment
+          <br />
+          <strong>Done ✓</strong>
+        </div>
+        <div className="hero-note note-two">Read chapter 4</div>
+        <div className="visual-card">
+          <div className="visual-card-top">
+            <span>Today’s focus</span>
+            <i />
+          </div>
+          <h3>Finish project notes</h3>
+          <p>Break it down. Start small.</p>
+          <div className="progress-track">
+            <span />
+          </div>
+          <small>One step closer</small>
+        </div>
+        <div className="check-orbit">
+          <FaCheck />
+        </div>
+      </div>
+    </section>
+    <section className="feature-section">
+      <div>
+        <p className="eyebrow">MADE FOR REAL STUDENT DAYS</p>
+        <h2>Simple enough to use every day.</h2>
+      </div>
+      <div className="feature-grid">
+        <article>
+          <span className="feature-icon purple">
+            <FaLayerGroup />
+          </span>
+          <h3>One calm workspace</h3>
+          <p>
+            Keep class work, personal goals, and reminders together without the
+            clutter.
+          </p>
+        </article>
+        <article>
+          <span className="feature-icon orange">
+            <FaClock />
+          </span>
+          <h3>Focus on now</h3>
+          <p>
+            See what is still in progress, then move it to done when you are
+            ready.
+          </p>
+        </article>
+        <article>
+          <span className="feature-icon green">
+            <FaCheck />
+          </span>
+          <h3>Celebrate progress</h3>
+          <p>
+            Every checked task becomes a visible reminder that you are getting
+            things done.
+          </p>
+        </article>
+      </div>
+    </section>
+  </div>
+);
 
 export default LandingPage;
-```
-
-<a id="file-frontend-task-management-system-src-component-logincomponent-jsx"></a>
-## `frontend/Task-Management-System/src/component/LoginComponent.jsx`
-
-```json
-{
-  "path": "frontend/Task-Management-System/src/component/LoginComponent.jsx",
-  "size_bytes": 3594,
-  "modified_utc": "2026-10-27T04:23:01.428497+00:00",
-  "mime_type": "text/plain",
-  "sha256": "41f17618b8f50f740e18e1334dff55529689820ad59b440714985fe3841b9dce"
-}
-```
-
-```jsx
-/* eslint-disable */
-import React, { useState } from "react";
-import { Container, Row, Col } from "react-bootstrap";
-import { loginApi, saveLoggedUser, storeBasicAuth } from "../service/AuthApiService";
-import { useNavigate } from "react-router-dom";
-import "../css/tasks.css";
-
-const LoginComponent = () => {
-  const [username, setUsername] = useState("");
-  const [password, setPassword] = useState("");
-  const navigate = useNavigate();
-  const [errors, setErrors] = useState({
-    username: "",
-    password: "",
-  });
-
-  async function handleLoginForm(event) {
-    event.preventDefault();
-
-    if (validateForm()) {
-      await loginApi(username, password)
-        .then((response) => {
-          console.log(response.data);
-          const basicAuth = "Basic " + btoa(username + ":" + password);
-          const role = response.data.role;
-          storeBasicAuth(basicAuth);
-          saveLoggedUser(response.data.id, username, role);
-          navigate(`/tasks`);
-        })
-        .catch((error) => console.error(error));
-    }
-  }
-
-  function validateForm() {
-    let valid = true;
-
-    const errorsCopy = { ...errors };
-
-    if (!username.trim()) {
-      errorsCopy.username = "Username required";
-      valid = false;
-    } else {
-      errorsCopy.username = "";
-    }
-
-    if (!password.trim()) {
-      errorsCopy.password = "Password required";
-      valid = false;
-    } else {
-      errorsCopy.password = "";
-    }
-    setErrors(errorsCopy);
-
-    return valid;
-  }
-
-  return (
-    <div className="login-page">
-      <Container>
-        <Row className="align-items-center">
-          <Col md={6} className="text-center">
-            <img src="/src/assets/loginPage.jpg" alt="Login Page" className="img-fluid" />
-          </Col>
-          <Col md={6}>
-            <div className="login-form bg-light shadow-lg p-4">
-              <h2 className="mb-4 text-center">Login</h2>
-              <form onSubmit={handleLoginForm}>
-                <div className="mb-3">
-                  <input
-                    type="text"
-                    name="username"
-                    className={`form-control ${
-                      errors.username ? "is-invalid" : ""
-                    }`}
-                    placeholder="Username"
-                    value={username}
-                    onChange={(event) => setUsername(event.target.value)}
-                  />
-                  {errors.username && (
-                    <div className="invalid-feedback">{errors.username}</div>
-                  )}
-                </div>
-                <div className="mb-3">
-                  <input
-                    type="password"
-                    name="password"
-                    className={`form-control ${
-                      errors.password ? "is-invalid" : ""
-                    }`}
-                    placeholder="Password"
-                    value={password}
-                    onChange={(event) => setPassword(event.target.value)}
-                  />
-                  {errors.password && (
-                    <div className="invalid-feedback">{errors.password}</div>
-                  )}
-                </div>
-                <div className="text-center">
-                  <button type="submit" className="btn btn-dark btn-block">
-                    Login
-                  </button>
-                </div>
-              </form>
-            </div>
-          </Col>
-        </Row>
-      </Container>
-    </div>
-  );
-};
-
-export default LoginComponent;
 ```
 
 <a id="file-frontend-task-management-system-src-component-taskboard-jsx"></a>
@@ -6085,19 +5686,32 @@ export default LoginComponent;
 ```json
 {
   "path": "frontend/Task-Management-System/src/component/TaskBoard.jsx",
-  "size_bytes": 5725,
-  "modified_utc": "2026-10-27T07:56:37.170210+00:00",
+  "size_bytes": 7853,
+  "modified_utc": "2026-12-17T15:35:57.480128+00:00",
   "mime_type": "text/plain",
-  "sha256": "92511c0671d2ef7ec204ad79ed4b03e9931d85cc80b886bf66c5503aebd9d41e"
+  "sha256": "5ba878329ed2244fcb2aca9032c4ef28b9afcbb8c9efdd4e1ac9f84bb3010c37"
 }
 ```
 
 ```jsx
 /* eslint-disable react/prop-types, react-hooks/exhaustive-deps */
 import { useEffect, useMemo, useState } from "react";
-import { FaArrowRotateRight, FaCheck, FaCircleExclamation, FaClipboardCheck, FaListCheck, FaMagnifyingGlass, FaPlus } from "react-icons/fa6";
+import {
+  FaArrowRotateRight,
+  FaCheck,
+  FaCircleExclamation,
+  FaClipboardCheck,
+  FaListCheck,
+  FaMagnifyingGlass,
+  FaPlus,
+} from "react-icons/fa6";
 import { useNavigate } from "react-router-dom";
-import { deleteTask, markDone, markPending, retrieveAllTasks } from "../service/TaskApiService";
+import {
+  deleteTask,
+  markDone,
+  markPending,
+  retrieveAllTasks,
+} from "../service/TaskApiService";
 import { toast } from "react-toastify";
 import TaskCard from "./TaskCard";
 
@@ -6111,10 +5725,18 @@ const TaskBoard = ({ userId, completedView = false }) => {
   const navigate = useNavigate();
 
   const loadTasks = async () => {
-    setLoading(true); setError("");
-    try { const response = await retrieveAllTasks(userId); setTasks(response.data); }
-    catch { setError("We could not load your tasks. Check that the backend is running and try again."); }
-    finally { setLoading(false); }
+    setLoading(true);
+    setError("");
+    try {
+      const response = await retrieveAllTasks(userId);
+      setTasks(response.data);
+    } catch {
+      setError(
+        "We could not load your tasks. Check that the backend is running and try again.",
+      );
+    } finally {
+      setLoading(false);
+    }
   };
 
   useEffect(() => {
@@ -6123,40 +5745,215 @@ const TaskBoard = ({ userId, completedView = false }) => {
     if (userId) loadTasks();
   }, [userId, completedView]);
 
-  const counts = useMemo(() => ({ total: tasks.length, completed: tasks.filter((task) => task.completed).length, pending: tasks.filter((task) => !task.completed).length }), [tasks]);
-  const filteredTasks = useMemo(() => tasks.filter((task) => {
-    const matchesSearch = `${task.task} ${task.details || ""}`.toLowerCase().includes(query.toLowerCase());
-    const matchesStatus = status === "all" || (status === "completed" ? task.completed : !task.completed);
-    return matchesSearch && matchesStatus;
-  }), [tasks, query, status]);
+  const counts = useMemo(
+    () => ({
+      total: tasks.length,
+      completed: tasks.filter((task) => task.completed).length,
+      pending: tasks.filter((task) => !task.completed).length,
+    }),
+    [tasks],
+  );
+  const filteredTasks = useMemo(
+    () =>
+      tasks.filter((task) => {
+        const matchesSearch = `${task.task} ${task.details || ""}`
+          .toLowerCase()
+          .includes(query.toLowerCase());
+        const matchesStatus =
+          status === "all" ||
+          (status === "completed" ? task.completed : !task.completed);
+        return matchesSearch && matchesStatus;
+      }),
+    [tasks, query, status],
+  );
 
   const changeStatus = async (task) => {
     setBusyId(task.id);
-    try { await (task.completed ? markPending(task.id) : markDone(task.id)); toast.success(task.completed ? "Task moved back to pending" : "Nice work — task completed!"); await loadTasks(); }
-    catch { toast.error("The task status could not be updated."); }
-    finally { setBusyId(null); }
+    try {
+      await (task.completed ? markPending(task.id) : markDone(task.id));
+      toast.success(
+        task.completed
+          ? "Task moved back to pending"
+          : "Nice work — task completed!",
+      );
+      await loadTasks();
+    } catch {
+      toast.error("The task status could not be updated.");
+    } finally {
+      setBusyId(null);
+    }
   };
   const removeTask = async (id) => {
     if (!window.confirm("Delete this task? This cannot be undone.")) return;
     setBusyId(id);
-    try { await deleteTask(id); setTasks((current) => current.filter((task) => task.id !== id)); toast.success("Task deleted"); }
-    catch { toast.error("The task could not be deleted."); }
-    finally { setBusyId(null); }
+    try {
+      await deleteTask(id);
+      setTasks((current) => current.filter((task) => task.id !== id));
+      toast.success("Task deleted");
+    } catch {
+      toast.error("The task could not be deleted.");
+    } finally {
+      setBusyId(null);
+    }
   };
 
   const heading = completedView ? "Completed tasks" : "My dashboard";
-  const subheading = completedView ? "Your finished work, all in one place." : "A small step today is still progress.";
-  return <section className="workspace-page">
-    <div className="page-intro"><div><p className="eyebrow">{completedView ? "TASK ARCHIVE" : "STUDENT PRODUCTIVITY"}</p><h1>{heading}</h1><p>{subheading}</p></div><button className="button" type="button" onClick={() => navigate("/add-task")}><FaPlus />Add task</button></div>
-    {!completedView && <div className="stat-grid"><div className="stat-card purple"><span><FaListCheck /></span><div><small>Total tasks</small><strong>{counts.total}</strong></div></div><div className="stat-card orange"><span><FaArrowRotateRight /></span><div><small>In progress</small><strong>{counts.pending}</strong></div></div><div className="stat-card green"><span><FaClipboardCheck /></span><div><small>Completed</small><strong>{counts.completed}</strong></div></div></div>}
-    <section className="task-panel"><div className="task-panel-top"><div><h2>{completedView ? "Your wins" : "Tasks to focus on"}</h2><p>{filteredTasks.length} task{filteredTasks.length === 1 ? "" : "s"} showing</p></div><button className="subtle-button" type="button" onClick={loadTasks} aria-label="Refresh tasks"><FaArrowRotateRight />Refresh</button></div>
-      <div className="task-tools"><label className="search-box"><FaMagnifyingGlass /><input value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Search tasks or notes..." /></label><select value={status} onChange={(event) => setStatus(event.target.value)} aria-label="Filter tasks by status"><option value="all">All statuses</option><option value="pending">In progress</option><option value="completed">Completed</option></select></div>
-      {loading && <div className="state-message"><span className="spinner" />Loading your workspace...</div>}
-      {!loading && error && <div className="state-message error"><FaCircleExclamation /><div><strong>Couldn’t load tasks</strong><p>{error}</p></div><button className="subtle-button" type="button" onClick={loadTasks}>Try again</button></div>}
-      {!loading && !error && filteredTasks.length === 0 && <div className="empty-state"><span><FaCheck /></span><h3>{query || status !== (completedView ? "completed" : "pending") ? "No matching tasks" : completedView ? "No completed tasks yet" : "Your list is clear"}</h3><p>{completedView ? "Finished tasks will show up here when you check them off." : "Add a task and turn a big plan into a doable next step."}</p>{!completedView && <button className="button" type="button" onClick={() => navigate("/add-task")}><FaPlus />Create your first task</button>}</div>}
-      {!loading && !error && filteredTasks.length > 0 && <div className="task-list">{filteredTasks.map((task) => <TaskCard key={task.id} task={task} busy={busyId === task.id} onToggle={changeStatus} onDelete={removeTask} onView={(id) => navigate(`/task-details/${id}`)} onEdit={(id) => navigate(`/update-task/${id}`)} />)}</div>}
+  const subheading = completedView
+    ? "Your finished work, all in one place."
+    : "A small step today is still progress.";
+  return (
+    <section className="workspace-page">
+      <div className="page-intro">
+        <div>
+          <p className="eyebrow">
+            {completedView ? "TASK ARCHIVE" : "STUDENT PRODUCTIVITY"}
+          </p>
+          <h1>{heading}</h1>
+          <p>{subheading}</p>
+        </div>
+        <button
+          className="button"
+          type="button"
+          onClick={() => navigate("/add-task")}
+        >
+          <FaPlus />
+          Add task
+        </button>
+      </div>
+      {!completedView && (
+        <div className="stat-grid">
+          <div className="stat-card purple">
+            <span>
+              <FaListCheck />
+            </span>
+            <div>
+              <small>Total tasks</small>
+              <strong>{counts.total}</strong>
+            </div>
+          </div>
+          <div className="stat-card orange">
+            <span>
+              <FaArrowRotateRight />
+            </span>
+            <div>
+              <small>In progress</small>
+              <strong>{counts.pending}</strong>
+            </div>
+          </div>
+          <div className="stat-card green">
+            <span>
+              <FaClipboardCheck />
+            </span>
+            <div>
+              <small>Completed</small>
+              <strong>{counts.completed}</strong>
+            </div>
+          </div>
+        </div>
+      )}
+      <section className="task-panel">
+        <div className="task-panel-top">
+          <div>
+            <h2>{completedView ? "Your wins" : "Tasks to focus on"}</h2>
+            <p>
+              {filteredTasks.length} task{filteredTasks.length === 1 ? "" : "s"}{" "}
+              showing
+            </p>
+          </div>
+          <button
+            className="subtle-button"
+            type="button"
+            onClick={loadTasks}
+            aria-label="Refresh tasks"
+          >
+            <FaArrowRotateRight />
+            Refresh
+          </button>
+        </div>
+        <div className="task-tools">
+          <label className="search-box">
+            <FaMagnifyingGlass />
+            <input
+              value={query}
+              onChange={(event) => setQuery(event.target.value)}
+              placeholder="Search tasks or notes..."
+            />
+          </label>
+          <select
+            value={status}
+            onChange={(event) => setStatus(event.target.value)}
+            aria-label="Filter tasks by status"
+          >
+            <option value="all">All statuses</option>
+            <option value="pending">In progress</option>
+            <option value="completed">Completed</option>
+          </select>
+        </div>
+        {loading && (
+          <div className="state-message">
+            <span className="spinner" />
+            Loading your workspace...
+          </div>
+        )}
+        {!loading && error && (
+          <div className="state-message error">
+            <FaCircleExclamation />
+            <div>
+              <strong>Couldn’t load tasks</strong>
+              <p>{error}</p>
+            </div>
+            <button className="subtle-button" type="button" onClick={loadTasks}>
+              Try again
+            </button>
+          </div>
+        )}
+        {!loading && !error && filteredTasks.length === 0 && (
+          <div className="empty-state">
+            <span>
+              <FaCheck />
+            </span>
+            <h3>
+              {query || status !== (completedView ? "completed" : "pending")
+                ? "No matching tasks"
+                : completedView
+                  ? "No completed tasks yet"
+                  : "Your list is clear"}
+            </h3>
+            <p>
+              {completedView
+                ? "Finished tasks will show up here when you check them off."
+                : "Add a task and turn a big plan into a doable next step."}
+            </p>
+            {!completedView && (
+              <button
+                className="button"
+                type="button"
+                onClick={() => navigate("/add-task")}
+              >
+                <FaPlus />
+                Create your first task
+              </button>
+            )}
+          </div>
+        )}
+        {!loading && !error && filteredTasks.length > 0 && (
+          <div className="task-list">
+            {filteredTasks.map((task) => (
+              <TaskCard
+                key={task.id}
+                task={task}
+                busy={busyId === task.id}
+                onToggle={changeStatus}
+                onDelete={removeTask}
+                onView={(id) => navigate(`/task-details/${id}`)}
+                onEdit={(id) => navigate(`/update-task/${id}`)}
+              />
+            ))}
+          </div>
+        )}
+      </section>
     </section>
-  </section>;
+  );
 };
 
 export default TaskBoard;
@@ -6168,26 +5965,76 @@ export default TaskBoard;
 ```json
 {
   "path": "frontend/Task-Management-System/src/component/TaskCard.jsx",
-  "size_bytes": 1528,
-  "modified_utc": "2026-10-27T04:23:01.425497+00:00",
+  "size_bytes": 1936,
+  "modified_utc": "2026-12-17T15:36:08.426494+00:00",
   "mime_type": "text/plain",
-  "sha256": "7bdff263dc74da7eaa083ad1f1871d5a05e88052c0b8e4a00c712546bc9f7f97"
+  "sha256": "d2363ea75fefea4f54eac40eeb0c2933901367aa6c51062079c148e7411f63bc"
 }
 ```
 
 ```jsx
 /* eslint-disable react/prop-types */
-import { FaCheck, FaEllipsis, FaEye, FaPen, FaRotateLeft, FaTrash } from "react-icons/fa6";
+import {
+  FaCheck,
+  FaEllipsis,
+  FaEye,
+  FaPen,
+  FaRotateLeft,
+  FaTrash,
+} from "react-icons/fa6";
 import { formatDate } from "../utils/taskHelpers";
 
 const TaskCard = ({ task, onToggle, onView, onEdit, onDelete, busy }) => {
   const complete = task.completed;
-  return <article className={`task-card ${complete ? "is-complete" : ""}`}>
-    <button className={`task-check ${complete ? "checked" : ""}`} type="button" onClick={() => onToggle(task)} disabled={busy} aria-label={complete ? "Mark task as pending" : "Mark task as complete"}>{complete && <FaCheck />}</button>
-    <div className="task-card-copy"><div className="task-card-heading"><h3>{task.task}</h3>{complete && <span className="status-pill complete">Completed</span>}</div>{task.details && <p>{task.details}</p>}<small>Created {formatDate(task.taskCreatedAt)}</small></div>
-    <div className="task-actions" aria-label="Task actions"><button type="button" title="View task" onClick={() => onView(task.id)}><FaEye /></button><button type="button" title="Edit task" onClick={() => onEdit(task.id)}><FaPen /></button><button type="button" title={complete ? "Return to pending" : "Complete task"} onClick={() => onToggle(task)} disabled={busy}>{complete ? <FaRotateLeft /> : <FaCheck />}</button><button className="danger" type="button" title="Delete task" onClick={() => onDelete(task.id)} disabled={busy}><FaTrash /></button></div>
-    <span className="task-menu-hint"><FaEllipsis /></span>
-  </article>;
+  return (
+    <article className={`task-card ${complete ? "is-complete" : ""}`}>
+      <button
+        className={`task-check ${complete ? "checked" : ""}`}
+        type="button"
+        onClick={() => onToggle(task)}
+        disabled={busy}
+        aria-label={complete ? "Mark task as pending" : "Mark task as complete"}
+      >
+        {complete && <FaCheck />}
+      </button>
+      <div className="task-card-copy">
+        <div className="task-card-heading">
+          <h3>{task.task}</h3>
+          {complete && <span className="status-pill complete">Completed</span>}
+        </div>
+        {task.details && <p>{task.details}</p>}
+        <small>Created {formatDate(task.taskCreatedAt)}</small>
+      </div>
+      <div className="task-actions" aria-label="Task actions">
+        <button type="button" title="View task" onClick={() => onView(task.id)}>
+          <FaEye />
+        </button>
+        <button type="button" title="Edit task" onClick={() => onEdit(task.id)}>
+          <FaPen />
+        </button>
+        <button
+          type="button"
+          title={complete ? "Return to pending" : "Complete task"}
+          onClick={() => onToggle(task)}
+          disabled={busy}
+        >
+          {complete ? <FaRotateLeft /> : <FaCheck />}
+        </button>
+        <button
+          className="danger"
+          type="button"
+          title="Delete task"
+          onClick={() => onDelete(task.id)}
+          disabled={busy}
+        >
+          <FaTrash />
+        </button>
+      </div>
+      <span className="task-menu-hint">
+        <FaEllipsis />
+      </span>
+    </article>
+  );
 };
 
 export default TaskCard;
@@ -6263,331 +6110,6 @@ const TaskEditor = ({ userId }) => {
 };
 
 export default TaskEditor;
-```
-
-<a id="file-frontend-task-management-system-src-component-taskhistory-jsx"></a>
-## `frontend/Task-Management-System/src/component/TaskHistory.jsx`
-
-```json
-{
-  "path": "frontend/Task-Management-System/src/component/TaskHistory.jsx",
-  "size_bytes": 4917,
-  "modified_utc": "2026-10-27T04:23:01.429503+00:00",
-  "mime_type": "text/plain",
-  "sha256": "b1589f61f39842b944a5deb2322c53b5ef94089d20c16d5816b2b279e41c073b"
-}
-```
-
-```jsx
-/* eslint-disable */
-import { useEffect, useState } from "react";
-import {
-  deleteTask,
-  markDone,
-  markPending,
-  retrieveAllTasks,
-} from "../service/TaskApiService";
-import { Link, useNavigate } from "react-router-dom";
-import { FaTrash, FaPen, FaEye, FaCheck, FaTimes } from "react-icons/fa";
-import "../css/tasks.css";
-
-const TaskHistory = ({ userId }) => {
-  const [tasks, setTasks] = useState([]);
-  const navigate = useNavigate();
-
-  useEffect(() => {
-    allTasks(userId);
-  }, [userId]);
-
-  function allTasks(userId) {
-    retrieveAllTasks(userId)
-      .then((response) => setTasks(response.data))
-      .catch((error) => console.log(error));
-  }
-
-  const viewTaskDetails = (task) => {
-    navigate(`/task-details/${task.id}`, { state: task });
-  };
-
-
-  function updateTask(id) {
-    navigate(`/update-task/${id}`);
-  }
-
-  function deleteTaskFun(id) {
-    deleteTask(id)
-      .then(() => allTasks(userId))
-      .catch((error) => console.log(error));
-  }
-
-  function markTask(id, isChecked) {
-    if (isChecked) {
-      markDone(id)
-        .then((response) => {
-          console.log(response.data.id);
-          allTasks(userId);
-        })
-        .catch((error) => console.error(error));
-    } else {
-      markPending(id)
-        .then((response) => {
-          console.log(response.data);
-          allTasks(userId);
-        })
-        .catch((error) => console.error(error));
-    }
-  }
-
-  return (
-    <div className="container py-5">
-      <div className="row justify-content-center">
-        <div className="col-md-8">
-          <div className="card shadow-lg">
-            <div className="card-body">
-              <div className="d-flex justify-content-between align-items-center mb-4">
-                <h2 className="m-0">Task History</h2>
-                <Link to="/add-task" className="btn btn-primary btn-sm">
-                  <i className="fas fa-plus me-2"></i> Add Task
-                </Link>
-              </div>
-              {tasks.map(
-                (task) =>
-                  task.completed && (
-                    <div key={task.id} className="card mb-4">
-                      <div className="card-body">
-                        <div className="d-flex justify-content-end gap-2 mb-2">
-                          <button
-                            className="btn btn-sm btn-outline-primary"
-                            onClick={() => viewTaskDetails(task)}
-                          >
-                            <FaEye />
-                          </button>
-                          <button
-                            className="btn btn-sm btn-outline-secondary"
-                            onClick={() => updateTask(task.id)}
-                          >
-                            <FaPen />
-                          </button>
-                          <button
-                            className="btn btn-sm btn-outline-danger"
-                            onClick={() => deleteTaskFun(task.id)}
-                          >
-                            <FaTrash />
-                          </button>
-                        </div>
-                        <div className="d-flex align-items-center gap-3">
-                          <div className="form-check">
-                            <input
-                              className="form-check-input"
-                              checked={task.completed}
-                              onChange={(e) =>
-                                markTask(task.id, e.target.checked)
-                              }
-                              type="checkbox"
-                            />
-                          </div>
-                          <div
-                            className={`${
-                              task.completed
-                                ? "text-decoration-line-through text-muted"
-                                : ""
-                            }`}
-                          >
-                            <strong>{task.task}</strong>
-                          </div>
-                        </div>
-                        <div className="mt-2">
-                          <small className="text-muted">
-                            Created: {task.taskCreatedAt}
-                          </small>
-                          <div>
-                            {task.completed ? (
-                              <FaCheck className="text-success" />
-                            ) : (
-                              <FaTimes className="text-danger" />
-                            )}
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  )
-              )}
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  );
-};
-
-export default TaskHistory;
-```
-
-<a id="file-frontend-task-management-system-src-component-taskscomponent-jsx"></a>
-## `frontend/Task-Management-System/src/component/TasksComponent.jsx`
-
-```json
-{
-  "path": "frontend/Task-Management-System/src/component/TasksComponent.jsx",
-  "size_bytes": 5468,
-  "modified_utc": "2026-10-27T04:23:01.430504+00:00",
-  "mime_type": "text/plain",
-  "sha256": "4fc8251258c0cf0228b5bbb5c37bcef95802c73d58ef0f93ab9ed9370c02e9d6"
-}
-```
-
-```jsx
-/* eslint-disable */
-import React, { useEffect, useState } from "react";
-import { deleteTask, markDone, markPending, retrieveAllTasks } from "../service/TaskApiService";
-import { Link, useNavigate } from "react-router-dom";
-import { FaPlus, FaTrash, FaPen, FaEye } from "react-icons/fa";
-import { toast } from 'react-toastify';
-import 'react-toastify/dist/ReactToastify.css';
-import "../css/tasks.css";
-
-const TasksComponent = ({ userId }) => {
-  const [tasks, setTasks] = useState([]);
-  const navigate = useNavigate();
-
-  useEffect(() => {
-    fetchTasks();
-  }, [userId]);
-
-  const fetchTasks = () => {
-    retrieveAllTasks(userId)
-      .then((response) => setTasks(response.data))
-      .catch((error) => console.log(error));
-  };
-
-  const updateTask = (id) => {
-    navigate(`/update-task/${id}`);
-  };
-
-  const deleteTaskFun = (id) => {
-    deleteTask(id)
-      .then(() => {
-        fetchTasks();
-        toast.success("Task deleted successfully");
-      })
-      .catch((error) => {
-        console.log(error);
-        toast.error("Failed to delete task");
-      });
-  };
-
-  const markTask = (id, isChecked) => {
-    if (isChecked) {
-      markDone(id)
-        .then(() => {
-          fetchTasks();
-          toast.success("Task marked as completed");
-        })
-        .catch((error) => {
-          console.error(error);
-          toast.error("Failed to mark task as completed");
-        });
-    } else {
-      markPending(id)
-        .then(() => {
-          fetchTasks();
-          toast.success("Task marked as pending");
-        })
-        .catch((error) => {
-          console.error(error);
-          toast.error("Failed to mark task as pending");
-        });
-    }
-  };
-
-  const viewTaskDetails = (task) => {
-    navigate(`/task-details/${task.id}`, { state: task });
-  };
-
-  return (
-    <div className="container py-5">
-      <div className="row justify-content-center">
-        <div className="col-md-8">
-          <div className="card shadow-lg">
-            <div className="card-body">
-              <div className="d-flex justify-content-between align-items-center mb-4">
-                <h2 className="m-0">Task List</h2>
-                <Link to="/add-task" className="btn btn-primary btn-sm">
-                  <FaPlus className="me-2" /> Add Task
-                </Link>
-              </div>
-              {tasks.map(
-                (task) =>
-                  !task.completed && (
-                    <div key={task.id} className="mb-4">
-                      <div className="card">
-                        <div className="card-body">
-                          <div className="d-flex justify-content-end gap-2 mb-2">
-                            <button
-                              className="btn btn-sm btn-outline-primary"
-                              onClick={() => viewTaskDetails(task)}
-                            >
-                              <FaEye />
-                            </button>
-                            <button
-                              className="btn btn-sm btn-outline-secondary"
-                              onClick={() => updateTask(task.id)}
-                            >
-                              <FaPen />
-                            </button>
-                            <button
-                              className="btn btn-sm btn-outline-danger"
-                              onClick={() => deleteTaskFun(task.id)}
-                            >
-                              <FaTrash />
-                            </button>
-                          </div>
-                          <div className="d-flex align-items-center gap-3">
-                            <div className="form-check">
-                              <input
-                                className="form-check-input"
-                                checked={task.completed}
-                                onChange={(e) =>
-                                  markTask(task.id, e.target.checked)
-                                }
-                                type="checkbox"
-                              />
-                            </div>
-                            <div
-                              className={`${
-                                task.completed
-                                  ? "text-decoration-line-through text-muted"
-                                  : ""
-                              }`}
-                            >
-                              <strong>{task.task}</strong>
-                            </div>
-                          </div>
-                          <div className="mt-2">
-                            <small className="text-muted">
-                              {task.updatedAt
-                                ? `Updated: ${new Date(
-                                    task.updatedAt
-                                  ).toLocaleString()}`
-                                : `Created: ${new Date(
-                                    task.taskCreatedAt
-                                  ).toLocaleString()}`}
-                            </small>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  )
-              )}
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  );
-};
-
-export default TasksComponent;
 ```
 
 <a id="file-frontend-task-management-system-src-component-themebutton-jsx"></a>
@@ -6740,245 +6262,6 @@ export const useTheme = () => useContext(ThemeContext);
 .delete-user:hover {
   background: #fce7e6;
 }
-```
-
-<a id="file-frontend-task-management-system-src-css-homepage-css"></a>
-## `frontend/Task-Management-System/src/css/HomePage.css`
-
-```json
-{
-  "path": "frontend/Task-Management-System/src/css/HomePage.css",
-  "size_bytes": 1165,
-  "modified_utc": "2026-10-18T17:01:06.654786+00:00",
-  "mime_type": "text/css",
-  "sha256": "8cdb02faad535236200b27e26db44095e9f9547bf3c89623bc0031ab3aa53b94"
-}
-```
-
-```css
-h1 span{
-    color: #9400FF;
-  }
-  
-  .center-in-page {
-      background-color: #fff;
-      color: #000;
-      height: 100vh;
-      display: flex;
-      align-items: center;
-    }
-    
-    .welcome-page h1 {
-      font-weight: bold;
-    }
-    
-    .welcome-page .lead {
-      font-size: 1.25rem;
-    }
-  
-    .center-in-page {
-      height: 100vh;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-  }
-  
-  h1 {
-      font-weight: bold;
-  }
-  
-  .text-primary {
-      color: #007bff;
-  }
-  
-  .lead {
-      font-size: 1.25rem;
-      line-height: 1.5;
-      color: #6c757d;
-  }
-  
-  .btn-primary {
-      background-color: #007bff;
-      border-color: #007bff;
-  }
-  
-  .btn-primary:hover {
-      background-color: #0056b3;
-      border-color: #0056b3;
-  }
-  
-  .home-page {
-    background-size: cover;
-    background-position: center;
-    min-height: 100vh;
-    padding: 100px 0;
-    color: #fff;
-}
-
-.home-page h1 {
-    font-size: 3rem;
-    font-weight: bold;
-}
-
-.home-page h1 span {
-    color: #FFA500; /* Orange color */
-}
-
-.home-page p {
-    font-size: 1.2rem;
-}
-```
-
-<a id="file-frontend-task-management-system-src-css-tasks-css"></a>
-## `frontend/Task-Management-System/src/css/tasks.css`
-
-```json
-{
-  "path": "frontend/Task-Management-System/src/css/tasks.css",
-  "size_bytes": 2327,
-  "modified_utc": "2026-10-18T17:01:06.654786+00:00",
-  "mime_type": "text/css",
-  "sha256": "c15e10a599dc35caf117a865de8cb99258888b5b472a01ec452b8243a146f606"
-}
-```
-
-```css
-.form-check-input:checked{
-    background-color: #9400FF;
-    border-color: #ffffff;
-}
-
-.form-check-input{
-    border-color: #000000;
-}
-
-
-
-.task-name:hover {
-    color: black;
-}
-
-.icon {
-    transition: color 0.3s;
-}
-
-.icon:hover {
-    color: black;
-}
-
-.task-item input[type="checkbox"] {
-    background-color: #ffffff;
-    border-color: #2b2727;
-  }
-
-  
-  
-  .task-text {
-    font-size: 25px;
-    margin-left: 1rem;
-  }
-  
-  .detail-card {
-    border-right: 2px solid #dee2e6; /* Add a border on the right side of the card body */
-}
-
-@media (max-width: 576px) {
-    .detail-card {
-        border-right: none; /* Remove the border on smaller screens */
-    }
-}
-
-
-.signup-form {
-    background-color: #fff;
-    border-radius: 10px;
-    box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.1);
-  }
-  
-  .signup-form input[type="text"],
-  .signup-form input[type="password"] {
-    border-radius: 5px;
-  }
-  
-  .signup-form button {
-    border-radius: 5px;
-  }
-  
-  .center-in-page {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 100vh;
-  }
-  
-  .signup-page {
-    min-height: 100vh;
-    display: flex;
-    align-items: center;
-    background-color: #f8f9fa;
-  }
-  
-  .signup-form {
-    background-color: #fff;
-  }
-  
-  .signup-form form {
-    max-width: 400px;
-    margin: auto;
-  }
-  
-  .signup-form input[type="text"],
-  .signup-form input[type="password"] {
-    border-radius: 0.25rem;
-  }
-  
-  .signup-form button {
-    border-radius: 0.25rem;
-  }
-  
-  .invalid-feedback {
-    display: block;
-    margin-top: 0.25rem;
-    font-size: 0.875rem;
-    color: #dc3545;
-  }
-  
-  /* login.css */
-
-.login-page {
-    background-color: #f7f7f7;
-    height: 100vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-  }
-  
-  .login-form {
-    border-radius: 10px;
-  }
-  
-  .login-form h2 {
-    color: #333;
-  }
-  
-  .login-form input[type="text"],
-  .login-form input[type="password"] {
-    border-radius: 5px;
-  }
-  
-  .login-form input[type="submit"] {
-    border-radius: 5px;
-    background-color: #343a40;
-  }
-  
-  .login-form input[type="submit"]:hover {
-    background-color: #212529;
-  }
-  
-  .login-form .invalid-feedback {
-    color: red;
-  }
-  
 ```
 
 <a id="file-frontend-task-management-system-src-design-css"></a>
@@ -8299,10 +7582,10 @@ public class AdminUserController {
 ```json
 {
   "path": "src/main/java/taskmanagementsystem/controller/AuthController.java",
-  "size_bytes": 1407,
-  "modified_utc": "2026-10-18T17:01:06.657785+00:00",
+  "size_bytes": 1396,
+  "modified_utc": "2026-12-17T15:58:33.173011+00:00",
   "mime_type": "application/octet-stream",
-  "sha256": "b8df01d59cdb5485888dd262729a80b5dacd59755768148fe8b6953644017649"
+  "sha256": "0546cad268ac245b3c92366b1385743895ad2bbc92a8e30dceae9247d604e010"
 }
 ```
 
@@ -8322,7 +7605,7 @@ import taskmanagementsystem.service.AuthService;
 import java.util.Optional;
 
 @RestController
-@RequestMapping("api/auth")
+@RequestMapping("/api/auth")
 public class AuthController {
     private final AuthService authService;
 
@@ -8330,10 +7613,9 @@ public class AuthController {
         this.authService = authService;
     }
 
-    @ResponseStatus(HttpStatus.CREATED)
     @PostMapping("/register")
     public ResponseEntity<AuthResponse> register(@Valid @RequestBody Register register){
-        return ResponseEntity.ok(authService.register(register));
+        return ResponseEntity.status(HttpStatus.CREATED).body(authService.register(register));
     }
 
     @PostMapping("/login")
@@ -8617,10 +7899,10 @@ public class ErrorDetails {
 ```json
 {
   "path": "src/main/java/taskmanagementsystem/exception/GlobalExceptionHandler.java",
-  "size_bytes": 1962,
-  "modified_utc": "2026-11-13T05:13:09.120861+00:00",
+  "size_bytes": 1960,
+  "modified_utc": "2026-12-17T15:59:16.132990+00:00",
   "mime_type": "application/octet-stream",
-  "sha256": "ba624d91cb840dbaf733173e19867f069b036bcf7dffe4064f6b7072c45ed9d8"
+  "sha256": "5f6ad3c64e4e7e14a0da334c57c2d9d5d269c5efb22c5eb817c699937a1bb06a"
 }
 ```
 
@@ -8646,7 +7928,7 @@ public class GlobalExceptionHandler {
                 resourceNotFoundException.getMessage(),
                 request.getDescription(false)
         );
-        return new ResponseEntity<>(errorDetails, HttpStatus.BAD_REQUEST);
+        return new ResponseEntity<>(errorDetails, HttpStatus.NOT_FOUND);
     }
 
     @ExceptionHandler(ApiException.class)
@@ -8699,21 +7981,21 @@ public class ResourceNotFoundException extends RuntimeException {
 }
 ```
 
-<a id="file-src-main-java-taskmanagementsystem-initilizer-initdatabase-java"></a>
-## `src/main/java/taskmanagementsystem/initilizer/InitDatabase.java`
+<a id="file-src-main-java-taskmanagementsystem-initializer-initdatabase-java"></a>
+## `src/main/java/taskmanagementsystem/initializer/InitDatabase.java`
 
 ```json
 {
-  "path": "src/main/java/taskmanagementsystem/initilizer/InitDatabase.java",
-  "size_bytes": 2382,
-  "modified_utc": "2026-11-03T19:17:37.998197+00:00",
+  "path": "src/main/java/taskmanagementsystem/initializer/InitDatabase.java",
+  "size_bytes": 2383,
+  "modified_utc": "2026-12-17T15:59:28.554320+00:00",
   "mime_type": "application/octet-stream",
-  "sha256": "84b87e04f729bf68b7cd8858412c1e97334ba69871a7f9f295a8e3317da72096"
+  "sha256": "906b4909b438c055af10f9f97b833c65d2b842385d5a950a274849dbb15d2106"
 }
 ```
 
 ```java
-package taskmanagementsystem.initilizer;
+package taskmanagementsystem.initializer;
 
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
@@ -8897,9 +8179,9 @@ public interface TaskRepository extends JpaRepository<Task, Integer> {
 {
   "path": "src/main/java/taskmanagementsystem/repository/UserRepository.java",
   "size_bytes": 469,
-  "modified_utc": "2026-10-18T17:01:06.660289+00:00",
+  "modified_utc": "2026-12-17T15:58:34.386962+00:00",
   "mime_type": "application/octet-stream",
-  "sha256": "4868ccb26a4c7503ea001b02e7ca022111c8ce08e156f90066890f4bd83fd839"
+  "sha256": "fe46d1f9938b5bc6e49d1f722c0ab0f4a2ca3878181792112c0d799740dfba56"
 }
 ```
 
@@ -8914,8 +8196,8 @@ import java.util.Optional;
 public interface UserRepository extends JpaRepository<User, Long> {
     Optional<User> findByUsername(String username);
     Optional<User> findByUsernameOrEmail(String username, String email);
-    Boolean existsByEmail(String email);
-    Boolean existsByUsername(String username);
+    boolean existsByEmail(String email);
+    boolean existsByUsername(String username);
 }
 ```
 
@@ -9059,10 +8341,10 @@ public class CustomUserDetails implements UserDetails {
 ```json
 {
   "path": "src/main/java/taskmanagementsystem/security/CustomUserDetailsService.java",
-  "size_bytes": 1380,
-  "modified_utc": "2026-10-18T17:01:06.661293+00:00",
+  "size_bytes": 1522,
+  "modified_utc": "2026-12-17T15:58:32.092755+00:00",
   "mime_type": "application/octet-stream",
-  "sha256": "d27820aa8abd1219ee0f48fb876d591f19ab6b34a4e2500b3ca78ca21c492f12"
+  "sha256": "a1105412b90c883f38ef554624add5c56f18dccd456707ccf6144f8a3fa393d1"
 }
 ```
 
@@ -9071,7 +8353,6 @@ package taskmanagementsystem.security;
 
 import lombok.AllArgsConstructor;
 import org.springframework.security.core.authority.SimpleGrantedAuthority;
-import org.springframework.security.core.userdetails.User;
 import org.springframework.security.core.userdetails.UserDetails;
 import org.springframework.security.core.userdetails.UserDetailsService;
 import org.springframework.security.core.userdetails.UsernameNotFoundException;
@@ -9096,11 +8377,13 @@ public class CustomUserDetailsService implements UserDetailsService {
 
         List<SimpleGrantedAuthority> authorities = Collections.singletonList(new SimpleGrantedAuthority(user.getRole()));
 
-        return new User(
-                usernameOrEmail,
-                user.getPassword(),
-                authorities
-        );
+        CustomUserDetails userDetails = new CustomUserDetails();
+        userDetails.setId(user.getId());
+        userDetails.setUsername(usernameOrEmail);
+        userDetails.setPassword(user.getPassword());
+        userDetails.setEmail(user.getEmail());
+        userDetails.setAuthorities(authorities);
+        return userDetails;
     }
 }
 ```
@@ -9111,23 +8394,20 @@ public class CustomUserDetailsService implements UserDetailsService {
 ```json
 {
   "path": "src/main/java/taskmanagementsystem/security/WebSecurityConfig.java",
-  "size_bytes": 2275,
-  "modified_utc": "2026-11-13T07:54:17.702598+00:00",
+  "size_bytes": 1839,
+  "modified_utc": "2026-12-17T15:58:32.454749+00:00",
   "mime_type": "application/octet-stream",
-  "sha256": "86bd30eaaf997415a5cf871f5f78f52b87951b7ae836203cd297192f4d7facaa"
+  "sha256": "7e866d652e993b3cdfbf916b106666aa61eef26352f5e21924b52b1865208ebd"
 }
 ```
 
 ```java
 package taskmanagementsystem.security;
 
-import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpMethod;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
-import org.springframework.security.authentication.AuthenticationManager;
 import org.springframework.security.config.Customizer;
-import org.springframework.security.config.annotation.authentication.configuration.AuthenticationConfiguration;
 import org.springframework.security.config.annotation.web.builders.HttpSecurity;
 import org.springframework.security.config.annotation.web.configuration.EnableWebSecurity;
 import org.springframework.security.config.annotation.web.configurers.AbstractHttpConfigurer;
@@ -9138,7 +8418,6 @@ import org.springframework.security.web.SecurityFilterChain;
 
 @Configuration
 @EnableWebSecurity
-@RequiredArgsConstructor
 public class WebSecurityConfig {
     @Bean
     public SecurityFilterChain securityFilterChain(HttpSecurity httpSecurity) throws Exception {
@@ -9157,11 +8436,6 @@ public class WebSecurityConfig {
             .sessionManagement(sm -> sm.sessionCreationPolicy(SessionCreationPolicy.STATELESS))
             .cors(Customizer.withDefaults())
             .build();
-    }
-
-    @Bean
-    public AuthenticationManager authenticationManager(AuthenticationConfiguration config) throws Exception {
-        return config.getAuthenticationManager();
     }
 
     @Bean
@@ -9275,10 +8549,10 @@ public class AuthServiceImpl implements AuthService {
 ```json
 {
   "path": "src/main/java/taskmanagementsystem/service/impl/TaskServiceImpl.java",
-  "size_bytes": 4255,
-  "modified_utc": "2026-11-13T08:30:10.645603+00:00",
+  "size_bytes": 4169,
+  "modified_utc": "2026-12-17T15:58:35.102879+00:00",
   "mime_type": "application/octet-stream",
-  "sha256": "408ac37dee5afb3f1dafdb1f808b32aa1d327b133d8cc95463d827bbe08279be"
+  "sha256": "59fa50aad9c9ab811d17ff8c12f9b83a10b04865b630188574596442e7918d27"
 }
 ```
 
@@ -9296,6 +8570,7 @@ import org.springframework.stereotype.Service;
 import org.springframework.http.HttpStatus;
 import taskmanagementsystem.service.TaskService;
 
+import java.time.Instant;
 import java.util.List;
 
 @Service
@@ -9310,8 +8585,9 @@ public class TaskServiceImpl implements TaskService {
 
     @Override
     public ApiResponse createTask(Task task, Long userId, String usernameOrEmail) {
-        requireCurrentUser(userId, usernameOrEmail);
-        User user = userRepository.findById(userId).orElseThrow(()->new ResourceNotFoundException("User not found, Id: " + userId));
+        User user = requireCurrentUser(userId, usernameOrEmail);
+        task.setId(null);
+        task.setTaskCreatedAt(Instant.now().toString());
         task.setUser(user);
 
         Task savedTask = taskRepository.save(task);
@@ -9326,8 +8602,7 @@ public class TaskServiceImpl implements TaskService {
 
     @Override
     public List<Task> getAllTasks(Long userId, String usernameOrEmail) {
-        requireCurrentUser(userId, usernameOrEmail);
-        User user = userRepository.findById(userId).orElseThrow(()->new ResourceNotFoundException("User not found, Id" + userId));
+        User user = requireCurrentUser(userId, usernameOrEmail);
         List<Task> taskList = taskRepository.findAllByUserId(user.getId());
         return taskList;
     }
@@ -9336,8 +8611,10 @@ public class TaskServiceImpl implements TaskService {
     public ApiResponse updateTask(Task task, Integer id, String usernameOrEmail) {
         Task foundTask = findOwnedTask(id, usernameOrEmail);
         foundTask.setTask(task.getTask());
-        foundTask.setCompleted(task.getCompleted());
-        foundTask.setDetails(task.getDetails()); // Set details
+        if (task.getCompleted() != null) {
+            foundTask.setCompleted(task.getCompleted());
+        }
+        foundTask.setDetails(task.getDetails());
         Task updatedTask = taskRepository.save(foundTask);
         return new ApiResponse("Task updated!",updatedTask);
     }
@@ -9868,10 +9145,10 @@ if __name__ == "__main__":
 
 ## Summary
 
-- Files discovered and included for processing: **78**
+- Files discovered and included for processing: **67**
 - Files skipped during discovery/read: **12**
-- Total included bytes: **547,636**
-- Text files: **77**
+- Total included bytes: **513,878**
+- Text files: **66**
 - Binary files: **1**
 
 ### Machine-readable file manifest
@@ -9904,18 +9181,18 @@ if __name__ == "__main__":
   },
   {
     "path": "frontend/Task-Management-System/package-lock.json",
-    "size_bytes": 173741,
-    "modified_utc": "2026-10-18T17:01:06.648285+00:00",
+    "size_bytes": 166019,
+    "modified_utc": "2026-12-17T15:33:33.612067+00:00",
     "mime_type": "application/json",
-    "sha256": "d0bea98edac2fbcedae03ef8f1d78c9fca1f8024a6a0b1a349600fc0c1715cb4",
+    "sha256": "79d31a5ec28fe4b1f87c15186b931b402340891285fb487606d2a7629ba4fc1e",
     "kind": "text"
   },
   {
     "path": "frontend/Task-Management-System/package.json",
-    "size_bytes": 945,
-    "modified_utc": "2026-10-18T17:01:06.648285+00:00",
+    "size_bytes": 882,
+    "modified_utc": "2026-12-17T15:33:33.472091+00:00",
     "mime_type": "application/json",
-    "sha256": "b5295dff59ca41c5d6d2ed3cb57de538c394110b0b804f481cc6372ec33ee462",
+    "sha256": "617ef3abd9977ea5007e2ea0ce2e80fc1a6b8288f602f8d070e73697c86dc37f",
     "kind": "text"
   },
   {
@@ -9975,107 +9252,51 @@ if __name__ == "__main__":
     "kind": "text"
   },
   {
-    "path": "frontend/Task-Management-System/src/component/AddTaskComponent.jsx",
-    "size_bytes": 3748,
-    "modified_utc": "2026-10-27T04:23:01.426501+00:00",
-    "mime_type": "text/plain",
-    "sha256": "b82ef0f5692a36da0c4a707204371cb39c601f5ae33c59e2472c6ef9e6777a60",
-    "kind": "text"
-  },
-  {
     "path": "frontend/Task-Management-System/src/component/AdminUsers.jsx",
-    "size_bytes": 3569,
-    "modified_utc": "2026-12-17T12:56:29.361304+00:00",
+    "size_bytes": 5664,
+    "modified_utc": "2026-12-17T15:35:36.540369+00:00",
     "mime_type": "text/plain",
-    "sha256": "dba40b5ae17b51e50b54527aa66a5bdca0b1cd569f2ee5497ac3812f3c49818f",
+    "sha256": "7b14a4f02a2544261ca80e3807f09d2084705de97cd81145bf5e93ae935c0f7a",
     "kind": "text"
   },
   {
     "path": "frontend/Task-Management-System/src/component/AppHeader.jsx",
-    "size_bytes": 2551,
-    "modified_utc": "2026-12-17T12:56:28.370173+00:00",
+    "size_bytes": 3596,
+    "modified_utc": "2026-12-17T15:35:32.820508+00:00",
     "mime_type": "text/plain",
-    "sha256": "68c6150b51a5dcfbb8a07fb311428dc16d9890b4daa2371be2dc64be02bf5423",
+    "sha256": "4d89e81d902f7f02fb5c7df599540a51c202ea72c8829f61dd8d855de5b1f285",
     "kind": "text"
   },
   {
     "path": "frontend/Task-Management-System/src/component/AuthPage.jsx",
-    "size_bytes": 4628,
-    "modified_utc": "2026-12-17T12:56:28.678701+00:00",
+    "size_bytes": 6526,
+    "modified_utc": "2026-12-17T15:35:45.146096+00:00",
     "mime_type": "text/plain",
-    "sha256": "2f9e345a53d60dc9ef41aa8e0d45d8abd80279ed7f793d87cdd281b51eb534a8",
-    "kind": "text"
-  },
-  {
-    "path": "frontend/Task-Management-System/src/component/CreateAccount.jsx",
-    "size_bytes": 4773,
-    "modified_utc": "2026-10-18T17:01:06.651787+00:00",
-    "mime_type": "text/plain",
-    "sha256": "5108c5f2b892d8564c43f88efac694115e1ade95a1527322fb01d0d35b32eb78",
-    "kind": "text"
-  },
-  {
-    "path": "frontend/Task-Management-System/src/component/DarkModeToggle.jsx",
-    "size_bytes": 800,
-    "modified_utc": "2026-10-27T04:23:01.426501+00:00",
-    "mime_type": "text/plain",
-    "sha256": "df32c52894f11dae8d12115fc11d6aa7ffecff657e7d6f333133df289b627842",
-    "kind": "text"
-  },
-  {
-    "path": "frontend/Task-Management-System/src/component/DetailPage.jsx",
-    "size_bytes": 2206,
-    "modified_utc": "2026-10-27T04:23:01.427499+00:00",
-    "mime_type": "text/plain",
-    "sha256": "c8e8c7338c36f5e83d1fc8ba589deb8118bf5f5ae9272c2ab8d7a6e886911a58",
-    "kind": "text"
-  },
-  {
-    "path": "frontend/Task-Management-System/src/component/HeaderComponent.jsx",
-    "size_bytes": 4274,
-    "modified_utc": "2026-10-27T04:23:01.427499+00:00",
-    "mime_type": "text/plain",
-    "sha256": "bef3d3646787fc7a09a07cf1b26f5206a84b2b7dbd46cc463695a9b05b1616cd",
-    "kind": "text"
-  },
-  {
-    "path": "frontend/Task-Management-System/src/component/Home.jsx",
-    "size_bytes": 846,
-    "modified_utc": "2026-10-27T04:23:01.428497+00:00",
-    "mime_type": "text/plain",
-    "sha256": "da86b1503a2d97e4078da40575b6220d82cb48a6ec9dbbf9f1a0831ab6e21aa6",
+    "sha256": "2ac95e4d93051399dd64c891496c2c969a6bcde111e4c00a1016f1adf2e668ff",
     "kind": "text"
   },
   {
     "path": "frontend/Task-Management-System/src/component/LandingPage.jsx",
-    "size_bytes": 2134,
-    "modified_utc": "2026-12-17T12:56:28.992688+00:00",
+    "size_bytes": 3097,
+    "modified_utc": "2026-12-17T15:35:52.195709+00:00",
     "mime_type": "text/plain",
-    "sha256": "d77bc9ea27847109dd223a6def6f302bcc35a51c07f85ea9b69776f91d58c223",
-    "kind": "text"
-  },
-  {
-    "path": "frontend/Task-Management-System/src/component/LoginComponent.jsx",
-    "size_bytes": 3594,
-    "modified_utc": "2026-10-27T04:23:01.428497+00:00",
-    "mime_type": "text/plain",
-    "sha256": "41f17618b8f50f740e18e1334dff55529689820ad59b440714985fe3841b9dce",
+    "sha256": "8681e33e705a96e32607ddc4a6fe2e3506223c037d3040bd869f4016460726e8",
     "kind": "text"
   },
   {
     "path": "frontend/Task-Management-System/src/component/TaskBoard.jsx",
-    "size_bytes": 5725,
-    "modified_utc": "2026-10-27T07:56:37.170210+00:00",
+    "size_bytes": 7853,
+    "modified_utc": "2026-12-17T15:35:57.480128+00:00",
     "mime_type": "text/plain",
-    "sha256": "92511c0671d2ef7ec204ad79ed4b03e9931d85cc80b886bf66c5503aebd9d41e",
+    "sha256": "5ba878329ed2244fcb2aca9032c4ef28b9afcbb8c9efdd4e1ac9f84bb3010c37",
     "kind": "text"
   },
   {
     "path": "frontend/Task-Management-System/src/component/TaskCard.jsx",
-    "size_bytes": 1528,
-    "modified_utc": "2026-10-27T04:23:01.425497+00:00",
+    "size_bytes": 1936,
+    "modified_utc": "2026-12-17T15:36:08.426494+00:00",
     "mime_type": "text/plain",
-    "sha256": "7bdff263dc74da7eaa083ad1f1871d5a05e88052c0b8e4a00c712546bc9f7f97",
+    "sha256": "d2363ea75fefea4f54eac40eeb0c2933901367aa6c51062079c148e7411f63bc",
     "kind": "text"
   },
   {
@@ -10092,22 +9313,6 @@ if __name__ == "__main__":
     "modified_utc": "2026-10-27T04:23:01.425497+00:00",
     "mime_type": "text/plain",
     "sha256": "d851c14b6205d114e033885f2dde9d403edc58a326aa5e0f582131addd530184",
-    "kind": "text"
-  },
-  {
-    "path": "frontend/Task-Management-System/src/component/TaskHistory.jsx",
-    "size_bytes": 4917,
-    "modified_utc": "2026-10-27T04:23:01.429503+00:00",
-    "mime_type": "text/plain",
-    "sha256": "b1589f61f39842b944a5deb2322c53b5ef94089d20c16d5816b2b279e41c073b",
-    "kind": "text"
-  },
-  {
-    "path": "frontend/Task-Management-System/src/component/TasksComponent.jsx",
-    "size_bytes": 5468,
-    "modified_utc": "2026-10-27T04:23:01.430504+00:00",
-    "mime_type": "text/plain",
-    "sha256": "4fc8251258c0cf0228b5bbb5c37bcef95802c73d58ef0f93ab9ed9370c02e9d6",
     "kind": "text"
   },
   {
@@ -10132,22 +9337,6 @@ if __name__ == "__main__":
     "modified_utc": "2026-11-13T08:31:51.373436+00:00",
     "mime_type": "text/css",
     "sha256": "a9d36a9f2dbb4b19352252cb8f85d521f6af379e6f968fe4a8a10142576d4a73",
-    "kind": "text"
-  },
-  {
-    "path": "frontend/Task-Management-System/src/css/HomePage.css",
-    "size_bytes": 1165,
-    "modified_utc": "2026-10-18T17:01:06.654786+00:00",
-    "mime_type": "text/css",
-    "sha256": "8cdb02faad535236200b27e26db44095e9f9547bf3c89623bc0031ab3aa53b94",
-    "kind": "text"
-  },
-  {
-    "path": "frontend/Task-Management-System/src/css/tasks.css",
-    "size_bytes": 2327,
-    "modified_utc": "2026-10-18T17:01:06.654786+00:00",
-    "mime_type": "text/css",
-    "sha256": "c15e10a599dc35caf117a865de8cb99258888b5b472a01ec452b8243a146f606",
     "kind": "text"
   },
   {
@@ -10272,10 +9461,10 @@ if __name__ == "__main__":
   },
   {
     "path": "src/main/java/taskmanagementsystem/controller/AuthController.java",
-    "size_bytes": 1407,
-    "modified_utc": "2026-10-18T17:01:06.657785+00:00",
+    "size_bytes": 1396,
+    "modified_utc": "2026-12-17T15:58:33.173011+00:00",
     "mime_type": "application/octet-stream",
-    "sha256": "b8df01d59cdb5485888dd262729a80b5dacd59755768148fe8b6953644017649",
+    "sha256": "0546cad268ac245b3c92366b1385743895ad2bbc92a8e30dceae9247d604e010",
     "kind": "text"
   },
   {
@@ -10336,10 +9525,10 @@ if __name__ == "__main__":
   },
   {
     "path": "src/main/java/taskmanagementsystem/exception/GlobalExceptionHandler.java",
-    "size_bytes": 1962,
-    "modified_utc": "2026-11-13T05:13:09.120861+00:00",
+    "size_bytes": 1960,
+    "modified_utc": "2026-12-17T15:59:16.132990+00:00",
     "mime_type": "application/octet-stream",
-    "sha256": "ba624d91cb840dbaf733173e19867f069b036bcf7dffe4064f6b7072c45ed9d8",
+    "sha256": "5f6ad3c64e4e7e14a0da334c57c2d9d5d269c5efb22c5eb817c699937a1bb06a",
     "kind": "text"
   },
   {
@@ -10351,11 +9540,11 @@ if __name__ == "__main__":
     "kind": "text"
   },
   {
-    "path": "src/main/java/taskmanagementsystem/initilizer/InitDatabase.java",
-    "size_bytes": 2382,
-    "modified_utc": "2026-11-03T19:17:37.998197+00:00",
+    "path": "src/main/java/taskmanagementsystem/initializer/InitDatabase.java",
+    "size_bytes": 2383,
+    "modified_utc": "2026-12-17T15:59:28.554320+00:00",
     "mime_type": "application/octet-stream",
-    "sha256": "84b87e04f729bf68b7cd8858412c1e97334ba69871a7f9f295a8e3317da72096",
+    "sha256": "906b4909b438c055af10f9f97b833c65d2b842385d5a950a274849dbb15d2106",
     "kind": "text"
   },
   {
@@ -10385,9 +9574,9 @@ if __name__ == "__main__":
   {
     "path": "src/main/java/taskmanagementsystem/repository/UserRepository.java",
     "size_bytes": 469,
-    "modified_utc": "2026-10-18T17:01:06.660289+00:00",
+    "modified_utc": "2026-12-17T15:58:34.386962+00:00",
     "mime_type": "application/octet-stream",
-    "sha256": "4868ccb26a4c7503ea001b02e7ca022111c8ce08e156f90066890f4bd83fd839",
+    "sha256": "fe46d1f9938b5bc6e49d1f722c0ab0f4a2ca3878181792112c0d799740dfba56",
     "kind": "text"
   },
   {
@@ -10416,18 +9605,18 @@ if __name__ == "__main__":
   },
   {
     "path": "src/main/java/taskmanagementsystem/security/CustomUserDetailsService.java",
-    "size_bytes": 1380,
-    "modified_utc": "2026-10-18T17:01:06.661293+00:00",
+    "size_bytes": 1522,
+    "modified_utc": "2026-12-17T15:58:32.092755+00:00",
     "mime_type": "application/octet-stream",
-    "sha256": "d27820aa8abd1219ee0f48fb876d591f19ab6b34a4e2500b3ca78ca21c492f12",
+    "sha256": "a1105412b90c883f38ef554624add5c56f18dccd456707ccf6144f8a3fa393d1",
     "kind": "text"
   },
   {
     "path": "src/main/java/taskmanagementsystem/security/WebSecurityConfig.java",
-    "size_bytes": 2275,
-    "modified_utc": "2026-11-13T07:54:17.702598+00:00",
+    "size_bytes": 1839,
+    "modified_utc": "2026-12-17T15:58:32.454749+00:00",
     "mime_type": "application/octet-stream",
-    "sha256": "86bd30eaaf997415a5cf871f5f78f52b87951b7ae836203cd297192f4d7facaa",
+    "sha256": "7e866d652e993b3cdfbf916b106666aa61eef26352f5e21924b52b1865208ebd",
     "kind": "text"
   },
   {
@@ -10448,10 +9637,10 @@ if __name__ == "__main__":
   },
   {
     "path": "src/main/java/taskmanagementsystem/service/impl/TaskServiceImpl.java",
-    "size_bytes": 4255,
-    "modified_utc": "2026-11-13T08:30:10.645603+00:00",
+    "size_bytes": 4169,
+    "modified_utc": "2026-12-17T15:58:35.102879+00:00",
     "mime_type": "application/octet-stream",
-    "sha256": "408ac37dee5afb3f1dafdb1f808b32aa1d327b133d8cc95463d827bbe08279be",
+    "sha256": "59fa50aad9c9ab811d17ff8c12f9b83a10b04865b630188574596442e7918d27",
     "kind": "text"
   },
   {
