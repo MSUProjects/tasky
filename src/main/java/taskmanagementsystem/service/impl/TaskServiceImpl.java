@@ -11,6 +11,7 @@ import org.springframework.stereotype.Service;
 import org.springframework.http.HttpStatus;
 import taskmanagementsystem.service.TaskService;
 
+import java.time.Instant;
 import java.util.List;
 
 @Service
@@ -25,8 +26,9 @@ public class TaskServiceImpl implements TaskService {
 
     @Override
     public ApiResponse createTask(Task task, Long userId, String usernameOrEmail) {
-        requireCurrentUser(userId, usernameOrEmail);
-        User user = userRepository.findById(userId).orElseThrow(()->new ResourceNotFoundException("User not found, Id: " + userId));
+        User user = requireCurrentUser(userId, usernameOrEmail);
+        task.setId(null);
+        task.setTaskCreatedAt(Instant.now().toString());
         task.setUser(user);
 
         Task savedTask = taskRepository.save(task);
@@ -41,8 +43,7 @@ public class TaskServiceImpl implements TaskService {
 
     @Override
     public List<Task> getAllTasks(Long userId, String usernameOrEmail) {
-        requireCurrentUser(userId, usernameOrEmail);
-        User user = userRepository.findById(userId).orElseThrow(()->new ResourceNotFoundException("User not found, Id" + userId));
+        User user = requireCurrentUser(userId, usernameOrEmail);
         List<Task> taskList = taskRepository.findAllByUserId(user.getId());
         return taskList;
     }
@@ -51,8 +52,10 @@ public class TaskServiceImpl implements TaskService {
     public ApiResponse updateTask(Task task, Integer id, String usernameOrEmail) {
         Task foundTask = findOwnedTask(id, usernameOrEmail);
         foundTask.setTask(task.getTask());
-        foundTask.setCompleted(task.getCompleted());
-        foundTask.setDetails(task.getDetails()); // Set details
+        if (task.getCompleted() != null) {
+            foundTask.setCompleted(task.getCompleted());
+        }
+        foundTask.setDetails(task.getDetails());
         Task updatedTask = taskRepository.save(foundTask);
         return new ApiResponse("Task updated!",updatedTask);
     }

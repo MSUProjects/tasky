@@ -13,7 +13,7 @@ import taskmanagementsystem.service.AuthService;
 import java.util.Optional;
 
 @RestController
-@RequestMapping("api/auth")
+@RequestMapping("/api/auth")
 public class AuthController {
     private final AuthService authService;
 
@@ -21,10 +21,9 @@ public class AuthController {
         this.authService = authService;
     }
 
-    @ResponseStatus(HttpStatus.CREATED)
     @PostMapping("/register")
     public ResponseEntity<AuthResponse> register(@Valid @RequestBody Register register){
-        return ResponseEntity.ok(authService.register(register));
+        return ResponseEntity.status(HttpStatus.CREATED).body(authService.register(register));
     }
 
     @PostMapping("/login")

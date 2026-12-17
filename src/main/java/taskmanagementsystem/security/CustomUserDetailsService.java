@@ -2,7 +2,6 @@ package taskmanagementsystem.security;
 
 import lombok.AllArgsConstructor;
 import org.springframework.security.core.authority.SimpleGrantedAuthority;
-import org.springframework.security.core.userdetails.User;
 import org.springframework.security.core.userdetails.UserDetails;
 import org.springframework.security.core.userdetails.UserDetailsService;
 import org.springframework.security.core.userdetails.UsernameNotFoundException;
@@ -27,10 +26,12 @@ public class CustomUserDetailsService implements UserDetailsService {
 
         List<SimpleGrantedAuthority> authorities = Collections.singletonList(new SimpleGrantedAuthority(user.getRole()));
 
-        return new User(
-                usernameOrEmail,
-                user.getPassword(),
-                authorities
-        );
+        CustomUserDetails userDetails = new CustomUserDetails();
+        userDetails.setId(user.getId());
+        userDetails.setUsername(usernameOrEmail);
+        userDetails.setPassword(user.getPassword());
+        userDetails.setEmail(user.getEmail());
+        userDetails.setAuthorities(authorities);
+        return userDetails;
     }
 }
